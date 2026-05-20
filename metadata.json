@@ -1,0 +1,5 @@
+{
+  "name": "Dolmuş Takip Sistemi (DTS)",
+  "description": "Karabük dolmuşları için gerçek zamanlı takip, saymanlık, rota ve ücret bilgilendirme sistemi.",
+  "requestFramePermissions": ["geolocation"]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dolmuş Takip Sistemi</string>
+    <string name="title_activity_main">Dolmuş Takip Sistemi</string>
+    <string name="package_name">com.karabuk.dts</string>
+    <string name="custom_url_scheme">com.karabuk.dts</string>
+</resources>

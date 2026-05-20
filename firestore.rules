@@ -1,0 +1,320 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users
+    // Document ID: {uid}
+    // Fields: uid, email, displayName, username, role, createdAt
+    //
+    // Collection: vehicles
+    // Document ID: {vehicleId}
+    // Fields: vehicleId, driverId, lat, lng, lastUpdated, passengerCount, routeId, status
+    //
+    // Collection: logs
+    // Document ID: {logId}
+    // Fields: vehicleId, count, timestamp
+    //
+    // Collection: stop_feedback
+    // Document ID: {feedbackId}
+    // Fields: stopId, userId, userName, userPhoto, type, comment, timestamp
+    //
+    // Collection: usernames
+    // Document ID: {username}
+    // Fields: uid
+    //
+    // Collection: routes
+    // Document ID: {routeId}
+    // Fields: id, name, stops, returnStops, prices, times, returnTimes, targetTravelTime
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    function isSuperAdmin() {
+      return isAuthenticated() && 
+        (
+          (request.auth.uid == "FdC11Sbq4vdiSVlp7l7aXW7AW683") ||
+          (request.auth.token.email.lower() == "harunreis01@gmail.com") ||
+          (exists(/databases/$(database)/documents/users/$(request.auth.uid)) && 
+           get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'super_admin')
+        );
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && 
+        (isSuperAdmin() || 
+         (exists(/databases/$(database)/documents/users/$(request.auth.uid)) && 
+          get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'));
+    }
+    
+    function isDriver() {
+      return isAuthenticated() && 
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'driver';
+    }
+
+    function isValidEmail(email) {
+      return email is string && email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return fields.hasAll(request.resource.data.keys());
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+    function isValidUser(data) {
+      return hasOnlyAllowedFields(['uid', 'email', 'displayName', 'username', 'role', 'createdAt', 'favoriteStops', 'photoURL']) &&
+             data.uid is string && data.uid.size() > 0 &&
+             data.email is string &&
+             data.displayName is string &&
+             data.username is string && data.username.size() >= 3 && data.username.size() <= 20 &&
+             data.role in ['passenger', 'driver', 'admin', 'super_admin'] &&
+             (!('favoriteStops' in data) || data.favoriteStops is list) &&
+             (!('photoURL' in data) || data.photoURL is string);
+    }
+
+    function isValidFeedback(data) {
+      return hasOnlyAllowedFields(['stopId', 'userId', 'userName', 'userPhoto', 'type', 'comment', 'timestamp']) &&
+             data.stopId is string &&
+             data.userId is string &&
+             data.userName is string &&
+             data.type in ['crowded', 'empty', 'issue', 'other'] &&
+             data.comment is string && data.comment.size() > 0 && data.comment.size() <= 1000 &&
+             data.timestamp is number &&
+             (!('userPhoto' in data) || data.userPhoto is string);
+    }
+
+    function isValidVehicle(data) {
+      return hasOnlyAllowedFields(['vehicleId', 'driverId', 'lat', 'lng', 'lastUpdated', 'passengerCount', 'routeId', 'status']) &&
+             data.vehicleId is string &&
+             data.driverId is string &&
+             data.lat is number &&
+             data.lng is number &&
+             data.lastUpdated is number &&
+             data.passengerCount is number &&
+             data.routeId is string &&
+             data.status in ['active', 'inactive', 'at_gate'];
+    }
+
+    function isValidSimulatedVehicle(data) {
+      return hasOnlyAllowedFields(['id', 'plate', 'routeId', 'status', 'direction', 'lastLocation', 'dailyTotal', 'passengers', 'progress', 'index', 'speed', 'waitingUntil']) &&
+             data.id is string &&
+             data.plate is string &&
+             data.routeId is string &&
+             data.status in ['idle', 'moving', 'waiting'] &&
+             data.direction in ['gidis', 'donus'] &&
+             data.lastLocation in ['merkez', 'varis'] &&
+             data.dailyTotal is number &&
+             data.passengers is number &&
+             data.progress is number &&
+             data.index is number &&
+             data.speed is number &&
+             data.waitingUntil is number;
+    }
+
+    function isValidSimulationState(data) {
+      return hasOnlyAllowedFields(['vehicles', 'lastUpdate']) &&
+             data.vehicles is list &&
+             data.lastUpdate is number;
+    }
+
+    function isValidSimulationHistory(data) {
+      return data.timestamp is number &&
+             data.activeVehicles is number &&
+             data.currentPassengers is number &&
+             data.totalDaily is number &&
+             (!('routeStats' in data) || data.routeStats is map) &&
+             (!('isBackfilled' in data) || data.isBackfilled is bool) &&
+             (!('isSimulatedCatchup' in data) || data.isSimulatedCatchup is bool);
+    }
+
+    function isValidRoute(data) {
+      return data.id is string &&
+             data.name is string &&
+             (!('stops' in data) || data.stops is list) &&
+             (!('prices' in data) || data.prices is map) &&
+             (!('times' in data) || data.times is list) &&
+             (!('returnTimes' in data) || data.returnTimes is list) &&
+             (!('returnStops' in data) || data.returnStops is list) &&
+             (!('targetTravelTime' in data) || data.targetTravelTime is number);
+    }
+
+    function isValidVehicleClaim(data) {
+      return hasOnlyAllowedFields(['vehicleId', 'driverId', 'driverName', 'routeId', 'startTime', 'startDailyTotal', 'active']) &&
+             data.vehicleId is string &&
+             data.driverId is string &&
+             data.driverName is string &&
+             data.routeId is string &&
+             data.startTime is number &&
+             data.startDailyTotal is number &&
+             data.active is bool;
+    }
+
+    function isClaimOwner(vehicleId) {
+      return isAuthenticated() && 
+             exists(/databases/$(database)/documents/vehicleClaims/$(vehicleId)) && 
+             get(/databases/$(database)/documents/vehicleClaims/$(vehicleId)).data.get('driverId', '') == request.auth.uid;
+    }
+
+    function isValidVehicleOverride(data) {
+      return hasOnlyAllowedFields(['vehicleId', 'passengers', 'lastUpdated']) &&
+             data.vehicleId is string &&
+             data.passengers is number && data.passengers >= 0 && data.passengers <= 15 &&
+             data.lastUpdated is number;
+    }
+
+    function isValidDriverRating(data) {
+      return hasOnlyAllowedFields(['driverId', 'passengerId', 'rating', 'comment', 'timestamp']) &&
+             data.driverId is string &&
+             data.passengerId is string &&
+             data.rating is number && data.rating >= 1 && data.rating <= 5 &&
+             data.timestamp is number &&
+             (!('comment' in data) || data.comment == null || data.comment is string);
+    }
+
+    // ===============================================================
+    // Rules
+    // ===============================================================
+
+    // Vehicle Claims
+    match /vehicleClaims/{vehicleId} {
+      allow read, get, list: if true;
+      allow create, update: if isAuthenticated() && 
+                    isValidVehicleClaim(request.resource.data) &&
+                    (request.resource.data.driverId == request.auth.uid || isAdmin());
+      // Highly permissive delete for claims to prevent stuck vehicles
+      allow delete: if isAuthenticated();
+    }
+
+    // Vehicle Overrides
+    match /vehicleOverrides/{vehicleId} {
+      allow read, get, list: if true;
+      allow create, update: if isAuthenticated() && 
+                               isValidVehicleOverride(request.resource.data);
+      // Highly permissive delete for overrides
+      allow delete: if isAuthenticated();
+    }
+
+    // Connection Test
+    match /test/connection {
+      allow read: if true;
+    }
+
+    // Simulated Vehicles Pool
+    match /simulated_vehicles/{plate} {
+      allow read, get, list: if true;
+      allow write: if isAuthenticated();
+    }
+
+    // Background Simulation State & Heartbeat
+    match /simulation/state {
+      allow read: if true;
+      allow write: if true; // Allow simulation server to persist state
+    }
+
+    match /simulation/heartbeat {
+      allow read: if true;
+      allow write: if true; // Allow clients to signal activity
+    }
+
+    // User Profiles
+    match /users/{userId} {
+      allow get: if isOwner(userId) || isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com");
+      allow list: if isAuthenticated(); // Allow authenticated users to list for leaderboard/admin purposes
+      
+      allow create: if isOwner(userId) && isValidUser(request.resource.data);
+      
+      allow update: if (isOwner(userId) || isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com")) && 
+                     isValidUser(request.resource.data);
+
+      allow delete: if isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com");
+    }
+
+    // Username Uniqueness
+    match /usernames/{username} {
+      allow read, get, list: if true;
+      allow create, update: if isAuthenticated();
+      allow delete: if isAdmin() || (isAuthenticated() && resource.data.uid == request.auth.uid);
+    }
+
+    // Pre-authorized Roles
+    match /pre_authorized_roles/{email} {
+      // Allow a user to read their own pre-authorized role (including variants), or allow admins to read all
+      // We use 'get' to allow the user to check specific variants without listing all
+      allow get: if isAuthenticated();
+      allow list: if isAdmin() || (isAuthenticated() && request.auth.token.get('email', '').lower() == "harunreis01@gmail.com");
+      allow write: if isAdmin() || (isAuthenticated() && request.auth.token.get('email', '').lower() == "harunreis01@gmail.com");
+    }
+
+    // Vehicle Locations
+    match /vehicles/{vehicleId} {
+      allow read, get, list: if true;
+      allow create: if isAuthenticated() && isValidVehicle(request.resource.data) && 
+                    (isAdmin() || (request.resource.data.driverId == request.auth.uid));
+      allow update: if isAuthenticated() && isValidVehicle(request.resource.data) && 
+                    (isAdmin() || (resource.data.driverId == request.auth.uid && request.resource.data.driverId == request.auth.uid));
+      allow delete: if isAdmin();
+    }
+
+    // Logs
+    match /logs/{logId} {
+      allow read: if isAdmin();
+      allow create: if (isDriver() || isAdmin()) && 
+                    request.resource.data.keys().hasAll(['vehicleId', 'count', 'timestamp']);
+      allow update, delete: if isAdmin();
+    }
+
+    // Stop Feedback
+    match /stop_feedback/{feedbackId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated() && 
+                    isValidFeedback(request.resource.data) &&
+                    request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isAdmin();
+    }
+
+    // Simulation History
+    match /simulation_history/{id} {
+      allow read, get, list: if true; // Allow API to fetch history
+      allow write: if true && isValidSimulationHistory(request.resource.data); // Allow simulation server to record history
+    }
+
+    // Routes Configuration (Remote Control)
+    match /routes/{routeId} {
+      allow read, get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Announcements
+    match /announcements/{id} {
+      allow read, get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Driver Ratings
+    match /driverRatings/{ratingId} {
+      allow read, get, list: if true;
+      allow create: if isAuthenticated() && 
+                    isValidDriverRating(request.resource.data) &&
+                    request.resource.data.passengerId == request.auth.uid;
+      allow update: if (isAdmin() || (isAuthenticated() && resource.data.passengerId == request.auth.uid)) &&
+                     isValidDriverRating(request.resource.data);
+      allow delete: if isAdmin() || (isAuthenticated() && resource.data.passengerId == request.auth.uid);
+    }
+  }
+}

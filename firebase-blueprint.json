@@ -1,0 +1,85 @@
+{
+  "entities": {
+    "Route": {
+      "title": "Route",
+      "description": "Configuration for a bus route, including schedule and pricing.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "The route number/ID (e.g., '10')" },
+        "name": { "type": "string", "description": "The name of the route" },
+        "stops": { "type": "array", "items": { "type": "string" }, "description": "List of stop IDs for the outbound trip" },
+        "returnStops": { "type": "array", "items": { "type": "string" }, "description": "List of stop IDs for the return trip" },
+        "prices": { 
+          "type": "object", 
+          "description": "Pricing for different passenger types",
+          "properties": {
+            "tam": { "type": "number" },
+            "ogrenci": { "type": "number" },
+            "emekli": { "type": "number" }
+          }
+        },
+        "times": { "type": "array", "items": { "type": "string" }, "description": "Departure times from the center" },
+        "returnTimes": { "type": "array", "items": { "type": "string" }, "description": "Departure times from the destination" },
+        "targetTravelTime": { "type": "number", "description": "Estimated travel time in minutes" }
+      },
+      "required": ["id", "name", "stops", "prices", "times", "returnTimes"]
+    },
+    "VehicleClaim": {
+      "title": "Vehicle Claim",
+      "description": "Information about which driver has taken over a deterministic vehicle.",
+      "type": "object",
+      "properties": {
+        "vehicleId": { "type": "string" },
+        "driverId": { "type": "string" },
+        "driverName": { "type": "string" },
+        "startTime": { "type": "number" },
+        "startDailyTotal": { "type": "number", "description": "Cumulative total at handover" },
+        "active": { "type": "boolean" }
+      },
+      "required": ["vehicleId", "driverId", "driverName", "startTime", "startDailyTotal", "active"]
+    },
+    "VehicleOverride": {
+      "title": "Vehicle Override",
+      "description": "Manual overrides for simulated vehicle state.",
+      "type": "object",
+      "properties": {
+        "vehicleId": { "type": "string" },
+        "passengers": { "type": "number" },
+        "lastUpdated": { "type": "number" }
+      },
+      "required": ["vehicleId", "passengers", "lastUpdated"]
+    },
+    "DriverRating": {
+      "title": "Driver Rating",
+      "description": "Passenger rating for a driver.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "driverId": { "type": "string" },
+        "passengerId": { "type": "string" },
+        "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+        "comment": { "type": "string" },
+        "timestamp": { "type": "number" }
+      },
+      "required": ["driverId", "passengerId", "rating", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/routes/{routeId}": {
+      "schema": "Route",
+      "description": "Collection of bus route configurations."
+    },
+    "/vehicleClaims/{vehicleId}": {
+      "schema": "VehicleClaim",
+      "description": "Real-time records of drivers taking over simulated vehicles."
+    },
+    "/vehicleOverrides/{vehicleId}": {
+      "schema": "VehicleOverride",
+      "description": "Driver-initiated overrides for passenger counts."
+    },
+    "/driverRatings/{ratingId}": {
+      "schema": "DriverRating",
+      "description": "Ratings provided by passengers to drivers."
+    }
+  }
+}

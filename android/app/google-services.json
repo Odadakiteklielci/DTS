@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "806706560228",
+    "project_id": "ai-studio-applet-webapp-34dc3",
+    "storage_bucket": "ai-studio-applet-webapp-34dc3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806706560228:android:c1c370956931538ea980f1",
+        "android_client_info": {
+          "package_name": "com.karabuk.dts"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "806706560228-4bde5af2kjvnri2omgtjdi8hphqdcei5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.karabuk.dts",
+            "certificate_hash": "3f220bd4d724106eadf3c9e3f1ee65547eae071b"
+          }
+        },
+        {
+          "client_id": "806706560228-ttbegh2prejavalpva821r7ncdibgd19.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOsUSDLzZG01STPhS4HLU7s0YdQSi45Jg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "806706560228-ttbegh2prejavalpva821r7ncdibgd19.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

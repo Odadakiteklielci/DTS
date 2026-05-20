@@ -1,0 +1,3089 @@
+[
+  {
+    "id": 1,
+    "kod": "Dk1",
+    "ad": "1 No Cd. 1",
+    "enlem": 41.2299,
+    "boylam": 32.65737638
+  },
+  {
+    "id": 2,
+    "kod": "Dk10",
+    "ad": "1002. Cd.. 2",
+    "enlem": 41.217,
+    "boylam": 32.6604
+  },
+  {
+    "id": 3,
+    "kod": "Dk100",
+    "ad": "A. Kapullu Bekir Esat 1",
+    "enlem": 41.2134,
+    "boylam": 32.6286
+  },
+  {
+    "id": 4,
+    "kod": "Dk105",
+    "ad": "A. Kapullu Trafo 2",
+    "enlem": 41.2151,
+    "boylam": 32.6285
+  },
+  {
+    "id": 5,
+    "kod": "Dk106",
+    "ad": "A. Kapullu Çocuk Parkı 1",
+    "enlem": 41.2164,
+    "boylam": 32.6285
+  },
+  {
+    "id": 6,
+    "kod": "Dk108",
+    "ad": "Adatepe",
+    "enlem": 41.2103,
+    "boylam": 32.6229
+  },
+  {
+    "id": 7,
+    "kod": "Dk11",
+    "ad": "1002. Cd. 3",
+    "enlem": 41.2181,
+    "boylam": 32.6601
+  },
+  {
+    "id": 8,
+    "kod": "Dk110",
+    "ad": "Adatepe Son",
+    "enlem": 41.2106,
+    "boylam": 32.625
+  },
+  {
+    "id": 9,
+    "kod": "Dk112",
+    "ad": "Adem Yavru Okul 2",
+    "enlem": 41.1896,
+    "boylam": 32.6
+  },
+  {
+    "id": 10,
+    "kod": "Dk113",
+    "ad": "Aden Evleri 1",
+    "enlem": 41.2042,
+    "boylam": 32.622
+  },
+  {
+    "id": 11,
+    "kod": "Dk114",
+    "ad": "Aden Evleri 2",
+    "enlem": 41.2039,
+    "boylam": 32.6218
+  },
+  {
+    "id": 12,
+    "kod": "Dk116",
+    "ad": "Afet Evleri 1",
+    "enlem": 41.2333,
+    "boylam": 32.6305
+  },
+  {
+    "id": 13,
+    "kod": "Dk118",
+    "ad": "Ahmet Haşim Cd. 1",
+    "enlem": 41.1889,
+    "boylam": 32.6189
+  },
+  {
+    "id": 14,
+    "kod": "Dk12",
+    "ad": "1002. Cd.. 4",
+    "enlem": 41.2187,
+    "boylam": 32.6599
+  },
+  {
+    "id": 15,
+    "kod": "Dk120",
+    "ad": "Ahmet Haşim Cd. 3",
+    "enlem": 41.1894,
+    "boylam": 32.6174
+  },
+  {
+    "id": 16,
+    "kod": "Dk122",
+    "ad": "Ahmet Haşim Cd. 5",
+    "enlem": 41.1909,
+    "boylam": 32.6156
+  },
+  {
+    "id": 17,
+    "kod": "Dk124",
+    "ad": "Alagüllük",
+    "enlem": 41.2124,
+    "boylam": 32.6456
+  },
+  {
+    "id": 18,
+    "kod": "Dk125",
+    "ad": "Almila Kafe",
+    "enlem": 41.2182,
+    "boylam": 32.6684
+  },
+  {
+    "id": 19,
+    "kod": "Dk127",
+    "ad": "Alparslan Gazi Okul 2",
+    "enlem": 41.1781,
+    "boylam": 32.6149
+  },
+  {
+    "id": 20,
+    "kod": "Dk128",
+    "ad": "Ali Gündüz 1",
+    "enlem": 41.2258,
+    "boylam": 32.6663
+  },
+  {
+    "id": 21,
+    "kod": "Dk129",
+    "ad": "Ali Gündüz 2",
+    "enlem": 41.226,
+    "boylam": 32.6663
+  },
+  {
+    "id": 22,
+    "kod": "Dk13",
+    "ad": "1002. Cd.. 5",
+    "enlem": 41.2186,
+    "boylam": 32.6604
+  },
+  {
+    "id": 23,
+    "kod": "Dk130",
+    "ad": "Anadolu Cami 1",
+    "enlem": 41.1781,
+    "boylam": 32.6164
+  },
+  {
+    "id": 24,
+    "kod": "Dk134",
+    "ad": "Antepoğlu Sanayi 1",
+    "enlem": 41.1569,
+    "boylam": 32.6473
+  },
+  {
+    "id": 25,
+    "kod": "Dk136",
+    "ad": "Arı Kooperatifi",
+    "enlem": 41.2243,
+    "boylam": 32.6641
+  },
+  {
+    "id": 26,
+    "kod": "Dk137",
+    "ad": "Arıcak A. Mah.",
+    "enlem": 41.1943,
+    "boylam": 32.5896
+  },
+  {
+    "id": 27,
+    "kod": "Dk138",
+    "ad": "Arıcak Köyü Cami",
+    "enlem": 41.1981,
+    "boylam": 32.5905
+  },
+  {
+    "id": 28,
+    "kod": "Dk14",
+    "ad": "1002. Cd.. 6",
+    "enlem": 41.2204,
+    "boylam": 32.6603
+  },
+  {
+    "id": 29,
+    "kod": "Dk141",
+    "ad": "Atatürk Bulvarı 1",
+    "enlem": 41.2013,
+    "boylam": 32.6283
+  },
+  {
+    "id": 30,
+    "kod": "Dk142",
+    "ad": "Atatürk Bulvarı 2",
+    "enlem": 41.2017,
+    "boylam": 32.6288
+  },
+  {
+    "id": 31,
+    "kod": "Dk143",
+    "ad": "Atatürk Bulvarı 3",
+    "enlem": 41.2068,
+    "boylam": 32.6363
+  },
+  {
+    "id": 32,
+    "kod": "Dk144",
+    "ad": "Atatürk Bulvarı 4",
+    "enlem": 41.207,
+    "boylam": 32.6363
+  },
+  {
+    "id": 33,
+    "kod": "Dk145",
+    "ad": "Atatürk Bulvarı 5",
+    "enlem": 41.2086,
+    "boylam": 32.6391
+  },
+  {
+    "id": 34,
+    "kod": "Dk146",
+    "ad": "Atatürk Cami 1",
+    "enlem": 41.2006,
+    "boylam": 32.6042
+  },
+  {
+    "id": 35,
+    "kod": "Dk147",
+    "ad": "Atatürk Cami 2",
+    "enlem": 41.2005,
+    "boylam": 32.6042
+  },
+  {
+    "id": 36,
+    "kod": "Dk148",
+    "ad": "Atatürk Ortaokulu",
+    "enlem": 41.2046,
+    "boylam": 32.6178
+  },
+  {
+    "id": 37,
+    "kod": "Dk149",
+    "ad": "Atlıhan 1",
+    "enlem": 41.208,
+    "boylam": 32.6236
+  },
+  {
+    "id": 38,
+    "kod": "Dk15",
+    "ad": "1002. Cd.. 7",
+    "enlem": 41.2204,
+    "boylam": 32.6606
+  },
+  {
+    "id": 39,
+    "kod": "Dk151",
+    "ad": "Aydınlıkevler Cami 2",
+    "enlem": 41.1749,
+    "boylam": 32.6163
+  },
+  {
+    "id": 40,
+    "kod": "Dk152",
+    "ad": "Bahaddin Gazi KYK Durağı 1",
+    "enlem": 41.2118,
+    "boylam": 32.674
+  },
+  {
+    "id": 41,
+    "kod": "Dk153",
+    "ad": "Bahaddin Gazi KYK Durağı 2",
+    "enlem": 41.2117,
+    "boylam": 32.674
+  },
+  {
+    "id": 42,
+    "kod": "Dk154",
+    "ad": "Bahtiyar Görkemli KYK",
+    "enlem": 41.2038,
+    "boylam": 32.6306
+  },
+  {
+    "id": 43,
+    "kod": "Dk155",
+    "ad": "Bahçelievler 1",
+    "enlem": 41.1748,
+    "boylam": 32.6183
+  },
+  {
+    "id": 44,
+    "kod": "Dk156",
+    "ad": "Bahçelievler 2",
+    "enlem": 41.1763,
+    "boylam": 32.6198
+  },
+  {
+    "id": 45,
+    "kod": "Dk159",
+    "ad": "Bahçelievler 5",
+    "enlem": 41.1778,
+    "boylam": 32.6192
+  },
+  {
+    "id": 46,
+    "kod": "Dk16",
+    "ad": "1002. Cd.. Su şehri 1",
+    "enlem": 41.2222,
+    "boylam": 32.6621
+  },
+  {
+    "id": 47,
+    "kod": "Dk161",
+    "ad": "Bahçelievler 7",
+    "enlem": 41.1792,
+    "boylam": 32.6205
+  },
+  {
+    "id": 48,
+    "kod": "Dk162",
+    "ad": "Bahçelievler 8",
+    "enlem": 41.1802,
+    "boylam": 32.6199
+  },
+  {
+    "id": 49,
+    "kod": "Dk164",
+    "ad": "Bahçelievler 10",
+    "enlem": 41.1808,
+    "boylam": 32.6206
+  },
+  {
+    "id": 50,
+    "kod": "Dk165",
+    "ad": "Bahçeşehir Koleji",
+    "enlem": 41.2136,
+    "boylam": 32.6452
+  },
+  {
+    "id": 51,
+    "kod": "Dk166",
+    "ad": "Balık Pazarı 1",
+    "enlem": 41.1944,
+    "boylam": 32.6195
+  },
+  {
+    "id": 52,
+    "kod": "Dk167",
+    "ad": "Balık Pazarı 2",
+    "enlem": 41.1944,
+    "boylam": 32.6196
+  },
+  {
+    "id": 53,
+    "kod": "Dk168",
+    "ad": "Balık Pazarı 3",
+    "enlem": 41.1945,
+    "boylam": 32.6198
+  },
+  {
+    "id": 54,
+    "kod": "Dk169",
+    "ad": "Balık Pazarı 4",
+    "enlem": 41.1945,
+    "boylam": 32.6199
+  },
+  {
+    "id": 55,
+    "kod": "Dk17",
+    "ad": "1002. Cd.. Su şehri 2",
+    "enlem": 41.2222,
+    "boylam": 32.6624
+  },
+  {
+    "id": 56,
+    "kod": "Dk171",
+    "ad": "Barış Mh. Durağı",
+    "enlem": 41.2187,
+    "boylam": 32.6865
+  },
+  {
+    "id": 57,
+    "kod": "Dk172",
+    "ad": "Bayır Mh.. SYM.",
+    "enlem": 41.1972,
+    "boylam": 32.6092
+  },
+  {
+    "id": 58,
+    "kod": "Dk174",
+    "ad": "Bayraktar Cd.. 1",
+    "enlem": 41.1995,
+    "boylam": 32.6049
+  },
+  {
+    "id": 59,
+    "kod": "Dk175",
+    "ad": "Bayraktar Cd.. 2",
+    "enlem": 41.1995,
+    "boylam": 32.605
+  },
+  {
+    "id": 60,
+    "kod": "Dk176",
+    "ad": "Bağ Yolu 1",
+    "enlem": 41.2109,
+    "boylam": 32.6283
+  },
+  {
+    "id": 61,
+    "kod": "Dk178",
+    "ad": "Belediye Evleri 1",
+    "enlem": 41.2363,
+    "boylam": 32.6621
+  },
+  {
+    "id": 62,
+    "kod": "Dk179",
+    "ad": "Belediye Evleri 2",
+    "enlem": 41.2363,
+    "boylam": 32.6621
+  },
+  {
+    "id": 63,
+    "kod": "Dk18",
+    "ad": "1010. Cd.. 1",
+    "enlem": 41.2208,
+    "boylam": 32.6726
+  },
+  {
+    "id": 64,
+    "kod": "Dk180",
+    "ad": "Belediye Hizmet Alanı",
+    "enlem": 41.2362,
+    "boylam": 32.6649
+  },
+  {
+    "id": 65,
+    "kod": "Dk184",
+    "ad": "Belen Köy Zirve",
+    "enlem": 41.1723,
+    "boylam": 32.6175
+  },
+  {
+    "id": 66,
+    "kod": "Dk185",
+    "ad": "Belen TOKİ 1",
+    "enlem": 41.1684,
+    "boylam": 32.6211
+  },
+  {
+    "id": 67,
+    "kod": "Dk19",
+    "ad": "1010 No Cd. 2",
+    "enlem": 41.2204,
+    "boylam": 32.6728
+  },
+  {
+    "id": 68,
+    "kod": "Dk190",
+    "ad": "Belen TOKİ 6",
+    "enlem": 41.1731,
+    "boylam": 32.6203
+  },
+  {
+    "id": 69,
+    "kod": "Dk191",
+    "ad": "Belen TOKİ 7",
+    "enlem": 41.172,
+    "boylam": 32.6206
+  },
+  {
+    "id": 70,
+    "kod": "Dk193",
+    "ad": "Belen TOKİ Şok 2",
+    "enlem": 41.1704,
+    "boylam": 32.6186
+  },
+  {
+    "id": 71,
+    "kod": "Dk198",
+    "ad": "Beytullah Cami",
+    "enlem": 41.1875,
+    "boylam": 32.6116
+  },
+  {
+    "id": 72,
+    "kod": "Dk199",
+    "ad": "Bostanbükü Karşıyaka Cami 1",
+    "enlem": 41.2139,
+    "boylam": 32.6769
+  },
+  {
+    "id": 73,
+    "kod": "Dk20",
+    "ad": "102 No Ayvazoğlu Sitesi Durağı 1",
+    "enlem": 41.239,
+    "boylam": 32.6562
+  },
+  {
+    "id": 74,
+    "kod": "Dk200",
+    "ad": "Bostanbükü Karşıyaka Cami 2",
+    "enlem": 41.2138,
+    "boylam": 32.6771
+  },
+  {
+    "id": 75,
+    "kod": "Dk201",
+    "ad": "Bostanbükü Katip Çelebi KYK 1",
+    "enlem": 41.2158,
+    "boylam": 32.681
+  },
+  {
+    "id": 76,
+    "kod": "Dk202",
+    "ad": "Bostanbükü Katip Çelebi KYK 2",
+    "enlem": 41.2156,
+    "boylam": 32.6814
+  },
+  {
+    "id": 77,
+    "kod": "Dk208",
+    "ad": "Bilgin Sk.. 2",
+    "enlem": 41.2129,
+    "boylam": 32.6328
+  },
+  {
+    "id": 78,
+    "kod": "Dk209",
+    "ad": "Birol Kooperatifi",
+    "enlem": 41.2244,
+    "boylam": 32.6638
+  },
+  {
+    "id": 79,
+    "kod": "Dk211",
+    "ad": "Bişkek 2",
+    "enlem": 41.1855,
+    "boylam": 32.6103
+  },
+  {
+    "id": 80,
+    "kod": "Dk212",
+    "ad": "Bişkek 3",
+    "enlem": 41.1845,
+    "boylam": 32.6084
+  },
+  {
+    "id": 81,
+    "kod": "Dk213",
+    "ad": "Bişkek 4",
+    "enlem": 41.1822,
+    "boylam": 32.6061
+  },
+  {
+    "id": 82,
+    "kod": "Dk214",
+    "ad": "Cami 1",
+    "enlem": 41.1909,
+    "boylam": 32.5954
+  },
+  {
+    "id": 83,
+    "kod": "Dk215",
+    "ad": "Cami 2",
+    "enlem": 41.1908,
+    "boylam": 32.5955
+  },
+  {
+    "id": 84,
+    "kod": "Dk216",
+    "ad": "Cevizkent 1",
+    "enlem": 41.2025,
+    "boylam": 32.6136
+  },
+  {
+    "id": 85,
+    "kod": "Dk218",
+    "ad": "Cevizkent Otopark",
+    "enlem": 41.2058,
+    "boylam": 32.6116
+  },
+  {
+    "id": 86,
+    "kod": "Dk219",
+    "ad": "Cezaevi",
+    "enlem": 41.1213,
+    "boylam": 32.6441
+  },
+  {
+    "id": 87,
+    "kod": "Dk220",
+    "ad": "Cumhuriyet Lisesi 1",
+    "enlem": 41.2322,
+    "boylam": 32.6614
+  },
+  {
+    "id": 88,
+    "kod": "Dk223",
+    "ad": "Cinci Durağı 2",
+    "enlem": 41.218,
+    "boylam": 32.6299
+  },
+  {
+    "id": 89,
+    "kod": "Dk224",
+    "ad": "Çamkent Ortaokulu",
+    "enlem": 41.211,
+    "boylam": 32.6178
+  },
+  {
+    "id": 90,
+    "kod": "Dk228",
+    "ad": "Çayan 2",
+    "enlem": 41.1848,
+    "boylam": 32.5961
+  },
+  {
+    "id": 91,
+    "kod": "Dk229",
+    "ad": "Çayır Cami",
+    "enlem": 41.1822,
+    "boylam": 32.6098
+  },
+  {
+    "id": 92,
+    "kod": "Dk23",
+    "ad": "107 No Beylerbeyi",
+    "enlem": 41.2412,
+    "boylam": 32.6586
+  },
+  {
+    "id": 93,
+    "kod": "Dk230",
+    "ad": "Çağrı İş Merkezi 1",
+    "enlem": 41.1937,
+    "boylam": 32.6124
+  },
+  {
+    "id": 94,
+    "kod": "Dk231",
+    "ad": "Çağrı İş Merkezi 2",
+    "enlem": 41.1939,
+    "boylam": 32.6124
+  },
+  {
+    "id": 95,
+    "kod": "Dk232",
+    "ad": "Çebioğlu 1",
+    "enlem": 41.2204,
+    "boylam": 32.6488
+  },
+  {
+    "id": 96,
+    "kod": "Dk234",
+    "ad": "Çelsantaş 1",
+    "enlem": 41.1989,
+    "boylam": 32.6077
+  },
+  {
+    "id": 97,
+    "kod": "Dk235",
+    "ad": "Çelsantaş 2",
+    "enlem": 41.199,
+    "boylam": 32.6076
+  },
+  {
+    "id": 98,
+    "kod": "Dk248",
+    "ad": "Çevre Şehircilik 1",
+    "enlem": 41.2258,
+    "boylam": 32.6614
+  },
+  {
+    "id": 99,
+    "kod": "Dk249",
+    "ad": "Çevre Şehircilik 2",
+    "enlem": 41.2257,
+    "boylam": 32.6614
+  },
+  {
+    "id": 100,
+    "kod": "Dk25",
+    "ad": "107 No Cd.. İstanbul Apt. Durağı",
+    "enlem": 41.2384,
+    "boylam": 32.66
+  },
+  {
+    "id": 101,
+    "kod": "Dk251",
+    "ad": "Çocuk Trafik Parkı",
+    "enlem": 41.2264,
+    "boylam": 32.6651
+  },
+  {
+    "id": 102,
+    "kod": "Dk252",
+    "ad": "Çorak Küme 1",
+    "enlem": 41.2076,
+    "boylam": 32.6328
+  },
+  {
+    "id": 103,
+    "kod": "Dk256",
+    "ad": "Demirpark 1",
+    "enlem": 41.2205,
+    "boylam": 32.6527
+  },
+  {
+    "id": 104,
+    "kod": "Dk258",
+    "ad": "Deretarla 1",
+    "enlem": 41.2148,
+    "boylam": 32.6322
+  },
+  {
+    "id": 105,
+    "kod": "Dk26",
+    "ad": "107 No Cd.. Şok Durağı",
+    "enlem": 41.2391,
+    "boylam": 32.6596
+  },
+  {
+    "id": 106,
+    "kod": "Dk260",
+    "ad": "Derviş 1",
+    "enlem": 41.1871,
+    "boylam": 32.5991
+  },
+  {
+    "id": 107,
+    "kod": "Dk263",
+    "ad": "Derviş 4",
+    "enlem": 41.1881,
+    "boylam": 32.5991
+  },
+  {
+    "id": 108,
+    "kod": "Dk265",
+    "ad": "Doğantepe 1",
+    "enlem": 41.2145,
+    "boylam": 32.6358
+  },
+ {
+    "id": 438,
+    "kod": "Dk266",
+    "ad": "Doğantepe 1",
+    "enlem": 41.2328,
+    "boylam": 32.6632
+  },
+  {
+    "id": 109,
+    "kod": "Dk268",
+    "ad": "Doğantepe 2",
+    "enlem": 41.2145,
+    "boylam": 32.6358
+  },
+  {
+    "id": 110,
+    "kod": "Dk269",
+    "ad": "Doğantepe 3",
+    "enlem": 41.2151,
+    "boylam": 32.6379
+  },
+  {
+    "id": 111,
+    "kod": "Dk27",
+    "ad": "107. Sk..",
+    "enlem": 41.2384,
+    "boylam": 32.6599
+  },
+  {
+    "id": 112,
+    "kod": "Dk270",
+    "ad": "Doğantepe 4",
+    "enlem": 41.215,
+    "boylam": 32.6378
+  },
+  {
+    "id": 113,
+    "kod": "Dk271",
+    "ad": "Doğantepe 5",
+    "enlem": 41.2153,
+    "boylam": 32.6402
+  },
+  {
+    "id": 114,
+    "kod": "Dk272",
+    "ad": "Doğantepe 6",
+    "enlem": 41.2153,
+    "boylam": 32.6401
+  },
+  {
+    "id": 115,
+    "kod": "Dk273",
+    "ad": "Dökecek Park",
+    "enlem": 41.2132,
+    "boylam": 32.6239
+  },
+  {
+    "id": 116,
+    "kod": "Dk274",
+    "ad": "Düzçam",
+    "enlem": 41.2121,
+    "boylam": 32.6245
+  },
+  {
+    "id": 117,
+    "kod": "Dk275",
+    "ad": "Diş Hastanesi",
+    "enlem": 41.1974,
+    "boylam": 32.6103
+  },
+  {
+    "id": 118,
+    "kod": "Dk276",
+    "ad": "Endüstri Meslek Lisesi",
+    "enlem": 41.1985,
+    "boylam": 32.6256
+  },
+  {
+    "id": 119,
+    "kod": "Dk277",
+    "ad": "Endüstri Meslek Lisesi Karşısı",
+    "enlem": 41.1991,
+    "boylam": 32.6256
+  },
+  {
+    "id": 120,
+    "kod": "Dk278",
+    "ad": "Emniyet Müdürlüğü Karşısı 1",
+    "enlem": 41.2189,
+    "boylam": 32.6508
+  },
+  {
+    "id": 121,
+    "kod": "Dk279",
+    "ad": "Emniyet Müdürlüğü Karşısı 2",
+    "enlem": 41.2184,
+    "boylam": 32.651
+  },
+  {
+    "id": 122,
+    "kod": "Dk28",
+    "ad": "115 No Bahçelievler",
+    "enlem": 41.2312,
+    "boylam": 32.6685
+  },
+  {
+    "id": 123,
+    "kod": "Dk280",
+    "ad": "Engin Sk.. 1",
+    "enlem": 41.191,
+    "boylam": 32.6109
+  },
+  {
+    "id": 124,
+    "kod": "Dk282",
+    "ad": "Erdem 1",
+    "enlem": 41.2188,
+    "boylam": 32.6486
+  },
+  {
+    "id": 125,
+    "kod": "Dk284",
+    "ad": "Ergenekon SYM",
+    "enlem": 41.2039,
+    "boylam": 32.6241
+  },
+  {
+    "id": 126,
+    "kod": "Dk285",
+    "ad": "Esen Sk. 1",
+    "enlem": 41.2057,
+    "boylam": 32.6306
+  },
+  {
+    "id": 127,
+    "kod": "Dk288",
+    "ad": "Esentepe Cd. 2",
+    "enlem": 41.21,
+    "boylam": 32.6314
+  },
+  {
+    "id": 128,
+    "kod": "Dk29",
+    "ad": "115 No Bulak Kavşağı",
+    "enlem": 41.2434,
+    "boylam": 32.6605
+  },
+  {
+    "id": 129,
+    "kod": "Dk290",
+    "ad": "Esentepe Cd.. 4",
+    "enlem": 41.2089,
+    "boylam": 32.6307
+  },
+  {
+    "id": 130,
+    "kod": "Dk291",
+    "ad": "Eser Sitesi 1",
+    "enlem": 41.2179,
+    "boylam": 32.6697
+  },
+  {
+    "id": 131,
+    "kod": "Dk292",
+    "ad": "Eser Sitesi 2",
+    "enlem": 41.2179,
+    "boylam": 32.6696
+  },
+  {
+    "id": 132,
+    "kod": "Dk293",
+    "ad": "Eski 112 1",
+    "enlem": 41.2358,
+    "boylam": 32.6577
+  },
+  {
+    "id": 133,
+    "kod": "Dk294",
+    "ad": "Eski 112 2",
+    "enlem": 41.2357,
+    "boylam": 32.6577
+  },
+  {
+    "id": 134,
+    "kod": "Dk295",
+    "ad": "Eski 112 3",
+    "enlem": 41.2363,
+    "boylam": 32.6567
+  },
+  {
+    "id": 135,
+    "kod": "Dk296",
+    "ad": "Eski Arıcak Yolu 1",
+    "enlem": 41.1925,
+    "boylam": 32.5941
+  },
+  {
+    "id": 136,
+    "kod": "Dk299",
+    "ad": "Eski Kantar 1",
+    "enlem": 41.197,
+    "boylam": 32.607
+  },
+  {
+    "id": 137,
+    "kod": "Dk3",
+    "ad": "1 No Cd.. 3",
+    "enlem": 41.2284,
+    "boylam": 32.6576
+  },
+  {
+    "id": 138,
+    "kod": "Dk30",
+    "ad": "115 No Bihter Hanım",
+    "enlem": 41.2415,
+    "boylam": 32.6623
+  },
+  {
+    "id": 139,
+    "kod": "Dk300",
+    "ad": "Eski Kantar 2",
+    "enlem": 41.197,
+    "boylam": 32.607
+  },
+  {
+    "id": 140,
+    "kod": "Dk303",
+    "ad": "Eski Şato",
+    "enlem": 41.1966,
+    "boylam": 32.6166
+  },
+  {
+    "id": 141,
+    "kod": "Dk304",
+    "ad": "Esra Market 1",
+    "enlem": 41.1736,
+    "boylam": 32.6171
+  },
+  {
+    "id": 142,
+    "kod": "Dk305",
+    "ad": "Esra Market 2",
+    "enlem": 41.1736,
+    "boylam": 32.6168
+  },
+  {
+    "id": 143,
+    "kod": "Dk306",
+    "ad": "Etiler Cd.. 1",
+    "enlem": 41.1985,
+    "boylam": 32.6062
+  },
+  {
+    "id": 144,
+    "kod": "Dk307",
+    "ad": "Etiler Cd.. 2",
+    "enlem": 41.1986,
+    "boylam": 32.6065
+  },
+  {
+    "id": 145,
+    "kod": "Dk308",
+    "ad": "Evkur",
+    "enlem": 41.195,
+    "boylam": 32.6174
+  },
+  {
+    "id": 146,
+    "kod": "Dk31",
+    "ad": "115 No Cd.. Alkonak Apt.",
+    "enlem": 41.2409,
+    "boylam": 32.6625
+  },
+  {
+    "id": 147,
+    "kod": "Dk310",
+    "ad": "Fatih Cd.. Durağı",
+    "enlem": 41.2171,
+    "boylam": 32.6762
+  },
+  {
+    "id": 148,
+    "kod": "Dk312",
+    "ad": "Fatih SYM 2",
+    "enlem": 41.184,
+    "boylam": 32.5919
+  },
+  {
+    "id": 149,
+    "kod": "Dk314",
+    "ad": "Fatih TOKİ 2",
+    "enlem": 41.1808,
+    "boylam": 32.5871
+  },
+  {
+    "id": 150,
+    "kod": "Dk318",
+    "ad": "Fevzi Çakmak SYM. 1",
+    "enlem": 41.187,
+    "boylam": 32.6179
+  },
+  {
+    "id": 151,
+    "kod": "Dk32",
+    "ad": "115 No Cd.. Doruk Sit. B Blok",
+    "enlem": 41.2333,
+    "boylam": 32.668
+  },
+  {
+    "id": 152,
+    "kod": "Dk320",
+    "ad": "Genel İş 1",
+    "enlem": 41.2218,
+    "boylam": 32.6716
+  },
+  {
+    "id": 153,
+    "kod": "Dk321",
+    "ad": "Genel İş 2",
+    "enlem": 41.222,
+    "boylam": 32.6717
+  },
+  {
+    "id": 154,
+    "kod": "Dk325",
+    "ad": "Göktürkler Cd..",
+    "enlem": 41.2015,
+    "boylam": 32.6216
+  },
+  {
+    "id": 155,
+    "kod": "Dk328",
+    "ad": "Hacıalay 2",
+    "enlem": 41.1887,
+    "boylam": 32.6122
+  },
+  {
+    "id": 156,
+    "kod": "Dk329",
+    "ad": "Hacıalay 3",
+    "enlem": 41.1876,
+    "boylam": 32.6132
+  },
+  {
+    "id": 157,
+    "kod": "Dk33",
+    "ad": "115. No Cd.. Hilal Apt. Karşısı",
+    "enlem": 41.2317,
+    "boylam": 32.6686
+  },
+  {
+    "id": 158,
+    "kod": "Dk331",
+    "ad": "Hamzalar 1",
+    "enlem": 41.1444,
+    "boylam": 32.6666
+  },
+  {
+    "id": 159,
+    "kod": "Dk336",
+    "ad": "Hastane Sitesi",
+    "enlem": 41.2343,
+    "boylam": 32.6656
+  },
+  {
+    "id": 160,
+    "kod": "Dk337",
+    "ad": "Horasanlı Cami 1",
+    "enlem": 41.1817,
+    "boylam": 32.6197
+  },
+  {
+    "id": 161,
+    "kod": "Dk339",
+    "ad": "Hubbi Hatun KYK 1",
+    "enlem": 41.2221,
+    "boylam": 32.648
+  },
+  {
+    "id": 162,
+    "kod": "Dk34",
+    "ad": "115 No Cd.. Konukevler Durağı",
+    "enlem": 41.2381,
+    "boylam": 32.6642
+  },
+  {
+    "id": 163,
+    "kod": "Dk340",
+    "ad": "Hubbi Hatun KYK 2",
+    "enlem": 41.222,
+    "boylam": 32.6481
+  },
+  {
+    "id": 164,
+    "kod": "Dk341",
+    "ad": "Hilal Tepe 1",
+    "enlem": 41.212,
+    "boylam": 32.6331
+  },
+  {
+    "id": 165,
+    "kod": "Dk342",
+    "ad": "Hilal Tepe 2",
+    "enlem": 41.2121,
+    "boylam": 32.6331
+  },
+  {
+    "id": 166,
+    "kod": "Dk343",
+    "ad": "İl Sağlık Müdürlüğü 1",
+    "enlem": 41.2299,
+    "boylam": 32.665
+  },
+  {
+    "id": 167,
+    "kod": "Dk348",
+    "ad": "İsmail Necati Efendi KYK",
+    "enlem": 41.225,
+    "boylam": 32.7146
+  },
+  {
+    "id": 168,
+    "kod": "Dk349",
+    "ad": "İstasyon",
+    "enlem": 41.1959,
+    "boylam": 32.6105
+  },
+  {
+    "id": 169,
+    "kod": "Dk35",
+    "ad": "115 No Cd.. İki Yaka Safir Durağı",
+    "enlem": 41.2423,
+    "boylam": 32.6616
+  },
+  {
+    "id": 170,
+    "kod": "Dk351",
+    "ad": "Kaleköy Eski Köy 2",
+    "enlem": 41.1249,
+    "boylam": 32.6174
+  },
+  {
+    "id": 171,
+    "kod": "Dk359",
+    "ad": "Kapullu 918 Giriş 1",
+    "enlem": 41.2303,
+    "boylam": 32.6247
+  },
+  {
+    "id": 172,
+    "kod": "Dk36",
+    "ad": "115 No Cd.. Karataş Apt.",
+    "enlem": 41.2348,
+    "boylam": 32.6666
+  },
+  {
+    "id": 173,
+    "kod": "Dk361",
+    "ad": "Kapullu Ahmet Aslan Cd.. Kavşak 1",
+    "enlem": 41.2223,
+    "boylam": 32.6264
+  },
+  {
+    "id": 174,
+    "kod": "Dk363",
+    "ad": "Kapullu Akdere Durağı",
+    "enlem": 41.2196,
+    "boylam": 32.6409
+  },
+  {
+    "id": 175,
+    "kod": "Dk364",
+    "ad": "Kapullu Başköy Yol Ayrımı",
+    "enlem": 41.2267,
+    "boylam": 32.6218
+  },
+  {
+    "id": 176,
+    "kod": "Dk365",
+    "ad": "Kapullu Cd.. 1",
+    "enlem": 41.2257,
+    "boylam": 32.6229
+  },
+  {
+    "id": 177,
+    "kod": "Dk367",
+    "ad": "Kapullu Cd.. Ebe Yeri 1",
+    "enlem": 41.2243,
+    "boylam": 32.6243
+  },
+  {
+    "id": 178,
+    "kod": "Dk370",
+    "ad": "Kapullu Merkez 1",
+    "enlem": 41.2201,
+    "boylam": 32.6279
+  },
+  {
+    "id": 179,
+    "kod": "Dk372",
+    "ad": "Kapullu Şehit Topçu Cd.. 922 Kavşak 1",
+    "enlem": 41.229,
+    "boylam": 32.6231
+  },
+  {
+    "id": 180,
+    "kod": "Dk374",
+    "ad": "Karabük Köyü Mh. 1",
+    "enlem": 41.1848,
+    "boylam": 32.6209
+  },
+  {
+    "id": 181,
+    "kod": "Dk376",
+    "ad": "Karabük Köyü Mh. 3",
+    "enlem": 41.1857,
+    "boylam": 32.6208
+  },
+  {
+    "id": 182,
+    "kod": "Dk377",
+    "ad": "Karabük Köyü Mh. 4",
+    "enlem": 41.187,
+    "boylam": 32.6214
+  },
+  {
+    "id": 183,
+    "kod": "Dk378",
+    "ad": "Karabük Köyü Mh. 5",
+    "enlem": 41.1873,
+    "boylam": 32.6196
+  },
+  {
+    "id": 184,
+    "kod": "Dk379",
+    "ad": "Karadeniz Cd.. 1",
+    "enlem": 41.1901,
+    "boylam": 32.6114
+  },
+  {
+    "id": 185,
+    "kod": "Dk38",
+    "ad": "120 Evler 1",
+    "enlem": 41.2086,
+    "boylam": 32.6362
+  },
+  {
+    "id": 186,
+    "kod": "Dk381",
+    "ad": "Kardeşler Sitesi 1",
+    "enlem": 41.2372,
+    "boylam": 32.6639
+  },
+  {
+    "id": 187,
+    "kod": "Dk382",
+    "ad": "Kardeşler Sitesi 2",
+    "enlem": 41.2372,
+    "boylam": 32.6641
+  },
+  {
+    "id": 188,
+    "kod": "Dk383",
+    "ad": "Karit Giriş 1",
+    "enlem": 41.2223,
+    "boylam": 32.7035
+  },
+  {
+    "id": 189,
+    "kod": "Dk384",
+    "ad": "Karit Giriş 2",
+    "enlem": 41.2227,
+    "boylam": 32.7035
+  },
+  {
+    "id": 190,
+    "kod": "Dk385",
+    "ad": "Kartaltepe Okul",
+    "enlem": 41.1993,
+    "boylam": 32.6134
+  },
+  {
+    "id": 191,
+    "kod": "Dk386",
+    "ad": "Kartaltepe Polis Lojmanı",
+    "enlem": 41.2005,
+    "boylam": 32.6117
+  },
+  {
+    "id": 192,
+    "kod": "Dk387",
+    "ad": "Karçimsa",
+    "enlem": 41.1706,
+    "boylam": 32.6364
+  },
+  {
+    "id": 193,
+    "kod": "Dk388",
+    "ad": "Kastamonu Yolu 1",
+    "enlem": 41.2172,
+    "boylam": 32.6629
+  },
+  {
+    "id": 194,
+    "kod": "Dk389",
+    "ad": "Kastamonu Yolu 2",
+    "enlem": 41.2169,
+    "boylam": 32.6763
+  },
+  {
+    "id": 195,
+    "kod": "Dk390",
+    "ad": "Kastamonu Yolu 3",
+    "enlem": 41.2179,
+    "boylam": 32.682
+  },
+  {
+    "id": 196,
+    "kod": "Dk391",
+    "ad": "Kastamonu Yolu 4",
+    "enlem": 41.2187,
+    "boylam": 32.6879
+  },
+  {
+    "id": 197,
+    "kod": "Dk392",
+    "ad": "Kastamonu Yolu 5",
+    "enlem": 41.2196,
+    "boylam": 32.6913
+  },
+  {
+    "id": 198,
+    "kod": "Dk393",
+    "ad": "Kastamonu Yolu 6",
+    "enlem": 41.2208,
+    "boylam": 32.6942
+  },
+  {
+    "id": 199,
+    "kod": "Dk395",
+    "ad": "Kastamonu Yolu 8",
+    "enlem": 41.2237,
+    "boylam": 32.7127
+  },
+  {
+    "id": 200,
+    "kod": "Dk396",
+    "ad": "Kayabaşı Giriş",
+    "enlem": 41.1895,
+    "boylam": 32.6151
+  },
+  {
+    "id": 201,
+    "kod": "Dk397",
+    "ad": "Kayabaşı Meydan 1",
+    "enlem": 41.189,
+    "boylam": 32.6152
+  },
+  {
+    "id": 202,
+    "kod": "Dk398",
+    "ad": "Kayabaşı Meydan 2",
+    "enlem": 41.1889,
+    "boylam": 32.6151
+  },
+  {
+    "id": 203,
+    "kod": "Dk399",
+    "ad": "Kayabaşı Çıkış",
+    "enlem": 41.1894,
+    "boylam": 32.6154
+  },
+  {
+    "id": 204,
+    "kod": "Dk400",
+    "ad": "Kbü Eğitim ve Araştırma Hastanesi 1",
+    "enlem": 41.2081,
+    "boylam": 32.6199
+  },
+  {
+    "id": 205,
+    "kod": "Dk401",
+    "ad": "Kbü Eğitim ve Araştırma Hastanesi 2",
+    "enlem": 41.2081,
+    "boylam": 32.6195
+  },
+  {
+    "id": 206,
+    "kod": "Dk402",
+    "ad": "Kbü Giriş",
+    "enlem": 41.2161,
+    "boylam": 32.6551
+  },
+  {
+    "id": 207,
+    "kod": "Dk405",
+    "ad": "Kemal Atalay Cd..",
+    "enlem": 41.2121,
+    "boylam": 32.6196
+  },
+  {
+    "id": 208,
+    "kod": "Dk406",
+    "ad": "Kemiklidere",
+    "enlem": 41.187,
+    "boylam": 32.6144
+  },
+  {
+    "id": 209,
+    "kod": "Dk407",
+    "ad": "Kentorman",
+    "enlem": 41.2138,
+    "boylam": 32.6179
+  },
+  {
+    "id": 210,
+    "kod": "Dk409",
+    "ad": "Kerim Baba Durağı 2",
+    "enlem": 41.1474,
+    "boylam": 32.6308
+  },
+  {
+    "id": 211,
+    "kod": "Dk41",
+    "ad": "155 No Cd.. Toros Durağı 1",
+    "enlem": 41.2397,
+    "boylam": 32.6634
+  },
+  {
+    "id": 212,
+    "kod": "Dk410",
+    "ad": "Kezban Durağı 1",
+    "enlem": 41.2111,
+    "boylam": 32.6416
+  },
+  {
+    "id": 213,
+    "kod": "Dk411",
+    "ad": "Kezban Durağı 2",
+    "enlem": 41.2109,
+    "boylam": 32.6417
+  },
+  {
+    "id": 214,
+    "kod": "Dk412",
+    "ad": "Kılavuzlar Sağlık Ocağı Durağı",
+    "enlem": 41.2163,
+    "boylam": 32.6668
+  },
+  {
+    "id": 215,
+    "kod": "Dk413",
+    "ad": "Kılavuzlar Vatan Cd.. 1",
+    "enlem": 41.2162,
+    "boylam": 32.6621
+  },
+  {
+    "id": 216,
+    "kod": "Dk414",
+    "ad": "Kılavuzlar Vatan Cd.. 2",
+    "enlem": 41.2162,
+    "boylam": 32.6639
+  },
+  {
+    "id": 217,
+    "kod": "Dk415",
+    "ad": "Kılavuzlar Vatan Cd.. 3",
+    "enlem": 41.2165,
+    "boylam": 32.6714
+  },
+  {
+    "id": 218,
+    "kod": "Dk416",
+    "ad": "Kılavuzlar Vatan Cd.. 4",
+    "enlem": 41.2163,
+    "boylam": 32.6745
+  },
+  {
+    "id": 219,
+    "kod": "Dk417",
+    "ad": "Kılavuzlar İlkokulu Durağı",
+    "enlem": 41.2164,
+    "boylam": 32.6686
+  },
+  {
+    "id": 220,
+    "kod": "Dk418",
+    "ad": "Kıymet Yazıcı KYK",
+    "enlem": 41.2013,
+    "boylam": 32.6128
+  },
+  {
+    "id": 221,
+    "kod": "Dk419",
+    "ad": "Kıymet Yazıcı Lisesi 1",
+    "enlem": 41.2008,
+    "boylam": 32.6086
+  },
+  {
+    "id": 222,
+    "kod": "Dk42",
+    "ad": "115 No Toros Durağı 2",
+    "enlem": 41.2399,
+    "boylam": 32.6635
+  },
+  {
+    "id": 223,
+    "kod": "Dk420",
+    "ad": "Kıymet Yazıcı Lisesi 2",
+    "enlem": 41.2008,
+    "boylam": 32.6086
+  },
+  {
+    "id": 224,
+    "kod": "Dk421",
+    "ad": "Kolej",
+    "enlem": 41.2047,
+    "boylam": 32.6176
+  },
+  {
+    "id": 225,
+    "kod": "Dk422",
+    "ad": "Kulepark Önü",
+    "enlem": 41.2061,
+    "boylam": 32.6207
+  },
+  {
+    "id": 226,
+    "kod": "Dk423",
+    "ad": "Kurtuluş Alagüllük Camii Durağı",
+    "enlem": 41.2125,
+    "boylam": 32.6448
+  },
+  {
+    "id": 227,
+    "kod": "Dk424",
+    "ad": "Kurtuluş Cami 1",
+    "enlem": 41.2113,
+    "boylam": 32.6365
+  },
+  {
+    "id": 228,
+    "kod": "Dk427",
+    "ad": "Kurtuluş Gökdere Durağı",
+    "enlem": 41.217,
+    "boylam": 32.6432
+  },
+  {
+    "id": 229,
+    "kod": "Dk428",
+    "ad": "Kurtuluş Halısaha 1",
+    "enlem": 41.214,
+    "boylam": 32.6385
+  },
+  {
+    "id": 230,
+    "kod": "Dk43",
+    "ad": "2 No Cd.. Park",
+    "enlem": 41.2277,
+    "boylam": 32.6634
+  },
+  {
+    "id": 231,
+    "kod": "Dk430",
+    "ad": "Kurtuluş Okul 1",
+    "enlem": 41.2124,
+    "boylam": 32.6374
+  },
+  {
+    "id": 232,
+    "kod": "Dk432",
+    "ad": "Köprübaşı 1",
+    "enlem": 41.1926,
+    "boylam": 32.6136
+  },
+  {
+    "id": 233,
+    "kod": "Dk433",
+    "ad": "Köprübaşı 2",
+    "enlem": 41.1929,
+    "boylam": 32.6141
+  },
+  {
+    "id": 234,
+    "kod": "Dk434",
+    "ad": "Kübanalar 1",
+    "enlem": 41.1982,
+    "boylam": 32.6229
+  },
+  {
+    "id": 235,
+    "kod": "Dk435",
+    "ad": "Kübanalar 2",
+    "enlem": 41.1997,
+    "boylam": 32.6222
+  },
+  {
+    "id": 236,
+    "kod": "Dk436",
+    "ad": "Kültür Merkezi 1",
+    "enlem": 41.2254,
+    "boylam": 32.6688
+  },
+  {
+    "id": 237,
+    "kod": "Dk437",
+    "ad": "Kültür Merkezi 2",
+    "enlem": 41.2254,
+    "boylam": 32.6687
+  },
+  {
+    "id": 238,
+    "kod": "Dk438",
+    "ad": "Küpler 919 No Sk.. Mezarlık Girişi 1",
+    "enlem": 41.2317,
+    "boylam": 32.6272
+  },
+  {
+    "id": 239,
+    "kod": "Dk44",
+    "ad": "28 Evler",
+    "enlem": 41.218,
+    "boylam": 32.6574
+  },
+  {
+    "id": 240,
+    "kod": "Dk441",
+    "ad": "Küpler Meydan 1",
+    "enlem": 41.2298,
+    "boylam": 32.6223
+  },
+  {
+    "id": 241,
+    "kod": "Dk443",
+    "ad": "Lala M. Paşa",
+    "enlem": 41.1828,
+    "boylam": 32.6109
+  },
+  {
+    "id": 242,
+    "kod": "Dk444",
+    "ad": "M. Akif 1",
+    "enlem": 41.2079,
+    "boylam": 32.6214
+  },
+  {
+    "id": 243,
+    "kod": "Dk446",
+    "ad": "M. Esen Karakol 2",
+    "enlem": 41.2067,
+    "boylam": 32.6265
+  },
+  {
+    "id": 244,
+    "kod": "Dk447",
+    "ad": "Makasbaşı 2",
+    "enlem": 41.1928,
+    "boylam": 32.6028
+  },
+  {
+    "id": 245,
+    "kod": "Dk448",
+    "ad": "Makbule Vergili Cami",
+    "enlem": 41.2087,
+    "boylam": 32.6394
+  },
+  {
+    "id": 246,
+    "kod": "Dk449",
+    "ad": "Mavi Büfe 1",
+    "enlem": 41.2255,
+    "boylam": 32.665
+  },
+  {
+    "id": 247,
+    "kod": "Dk450",
+    "ad": "Mavi Büfe 2",
+    "enlem": 41.2257,
+    "boylam": 32.6649
+  },
+  {
+    "id": 248,
+    "kod": "Dk451",
+    "ad": "Medikar 1",
+    "enlem": 41.2172,
+    "boylam": 32.6485
+  },
+  {
+    "id": 249,
+    "kod": "Dk452",
+    "ad": "Medikar 2",
+    "enlem": 41.2165,
+    "boylam": 32.6486
+  },
+  {
+    "id": 250,
+    "kod": "Dk454",
+    "ad": "Mehmet Vergili 1",
+    "enlem": 41.221,
+    "boylam": 32.657
+  },
+  {
+    "id": 251,
+    "kod": "Dk455",
+    "ad": "Mehmet Vergili 2",
+    "enlem": 41.2208,
+    "boylam": 32.6573
+  },
+  {
+    "id": 252,
+    "kod": "Dk456",
+    "ad": "Mehmet Zeki Koç 1",
+    "enlem": 41.2015,
+    "boylam": 32.6046
+  },
+  {
+    "id": 253,
+    "kod": "Dk457",
+    "ad": "Mehmet Zeki Koç 2",
+    "enlem": 41.2015,
+    "boylam": 32.6048
+  },
+  {
+    "id": 254,
+    "kod": "Dk46",
+    "ad": "3 Yol 1",
+    "enlem": 41.2304,
+    "boylam": 32.6573
+  },
+  {
+    "id": 255,
+    "kod": "Dk460",
+    "ad": "Mescid",
+    "enlem": 41.2113,
+    "boylam": 32.6066
+  },
+  {
+    "id": 256,
+    "kod": "Dk462",
+    "ad": "Mescid-i Aksa Cami 2",
+    "enlem": 41.2118,
+    "boylam": 32.6299
+  },
+  {
+    "id": 257,
+    "kod": "Dk464",
+    "ad": "Muradiye Cami 1",
+    "enlem": 41.2307,
+    "boylam": 32.6256
+  },
+  {
+    "id": 258,
+    "kod": "Dk466",
+    "ad": "Musalla Mh.. Durağı",
+    "enlem": 41.2199,
+    "boylam": 32.6911
+  },
+  {
+    "id": 259,
+    "kod": "Dk469",
+    "ad": "Millet Bahçesi",
+    "enlem": 41.1952,
+    "boylam": 32.6188
+  },
+  {
+    "id": 260,
+    "kod": "Dk470",
+    "ad": "Millet Cd.. 1",
+    "enlem": 41.1926,
+    "boylam": 32.6028
+  },
+  {
+    "id": 261,
+    "kod": "Dk471",
+    "ad": "Mimoza",
+    "enlem": 41.2027,
+    "boylam": 32.6177
+  },
+  {
+    "id": 262,
+    "kod": "Dk472",
+    "ad": "Minibüs Durağı 1",
+    "enlem": 41.194,
+    "boylam": 32.6156
+  },
+  {
+    "id": 263,
+    "kod": "Dk474",
+    "ad": "Namık Kemal Cami",
+    "enlem": 41.2035,
+    "boylam": 32.6077
+  },
+  {
+    "id": 264,
+    "kod": "Dk475",
+    "ad": "Namık Kemal Köprü",
+    "enlem": 41.2034,
+    "boylam": 32.6076
+  },
+  {
+    "id": 265,
+    "kod": "Dk476",
+    "ad": "Namık Kemal SYM 1",
+    "enlem": 41.2033,
+    "boylam": 32.6089
+  },
+  {
+    "id": 266,
+    "kod": "Dk477",
+    "ad": "Namık Kemal SYM 2",
+    "enlem": 41.2033,
+    "boylam": 32.6089
+  },
+  {
+    "id": 267,
+    "kod": "Dk478",
+    "ad": "Necatibey Cd.. 1",
+    "enlem": 41.2064,
+    "boylam": 32.6178
+  },
+  {
+    "id": 268,
+    "kod": "Dk479",
+    "ad": "Necatibey Cd.. 2",
+    "enlem": 41.2064,
+    "boylam": 32.6177
+  },
+  {
+    "id": 269,
+    "kod": "Dk48",
+    "ad": "30 No Cd.. 1",
+    "enlem": 41.2315,
+    "boylam": 32.6589
+  },
+  {
+    "id": 270,
+    "kod": "Dk480",
+    "ad": "Nurmar",
+    "enlem": 41.2181,
+    "boylam": 32.6638
+  },
+  {
+    "id": 271,
+    "kod": "Dk481",
+    "ad": "Oba Durak",
+    "enlem": 41.2352,
+    "boylam": 32.6536
+  },
+  {
+    "id": 272,
+    "kod": "Dk482",
+    "ad": "Onur Sahası",
+    "enlem": 41.2062,
+    "boylam": 32.6209
+  },
+  {
+    "id": 273,
+    "kod": "Dk484",
+    "ad": "Ormancı Park 1",
+    "enlem": 41.2376,
+    "boylam": 32.658
+  },
+  {
+    "id": 274,
+    "kod": "Dk486",
+    "ad": "Ormancılar Sitesi 1",
+    "enlem": 41.2367,
+    "boylam": 32.6593
+  },
+  {
+    "id": 275,
+    "kod": "Dk487",
+    "ad": "Ormancılar Sitesi 2",
+    "enlem": 41.2366,
+    "boylam": 32.6593
+  },
+  {
+    "id": 276,
+    "kod": "Dk488",
+    "ad": "Ortaokul 1",
+    "enlem": 41.189,
+    "boylam": 32.6
+  },
+  {
+    "id": 277,
+    "kod": "Dk49",
+    "ad": "30 No Cd.. 2",
+    "enlem": 41.2314,
+    "boylam": 32.659
+  },
+  {
+    "id": 278,
+    "kod": "Dk492",
+    "ad": "OSB MYO",
+    "enlem": 41.1411,
+    "boylam": 32.6585
+  },
+  {
+    "id": 279,
+    "kod": "Dk496",
+    "ad": "Oğuzlar 2",
+    "enlem": 41.1889,
+    "boylam": 32.5972
+  },
+  {
+    "id": 280,
+    "kod": "Dk497",
+    "ad": "Ö. Lütfü Özaytaç Okul 1",
+    "enlem": 41.2295,
+    "boylam": 32.6669
+  },
+  {
+    "id": 281,
+    "kod": "Dk498",
+    "ad": "Ö. Lütfü Özaytaç Okul 2",
+    "enlem": 41.2296,
+    "boylam": 32.6671
+  },
+  {
+    "id": 282,
+    "kod": "Dk5",
+    "ad": "1Nolu Cd.. 5",
+    "enlem": 41.2272,
+    "boylam": 32.6584
+  },
+  {
+    "id": 283,
+    "kod": "Dk50",
+    "ad": "33 No Cd.. 1",
+    "enlem": 41.23,
+    "boylam": 32.6534
+  },
+  {
+    "id": 284,
+    "kod": "Dk505",
+    "ad": "Öğlebeli Asansör 1",
+    "enlem": 41.196,
+    "boylam": 32.6281
+  },
+  {
+    "id": 285,
+    "kod": "Dk507",
+    "ad": "Öğlebeli Merkez Cami",
+    "enlem": 41.1977,
+    "boylam": 32.6328
+  },
+  {
+    "id": 286,
+    "kod": "Dk51",
+    "ad": "33 No Cd.. 2",
+    "enlem": 41.2301,
+    "boylam": 32.6535
+  },
+  {
+    "id": 287,
+    "kod": "Dk510",
+    "ad": "Öğretmenler Sitesi",
+    "enlem": 41.2188,
+    "boylam": 32.6722
+  },
+  {
+    "id": 288,
+    "kod": "Dk513",
+    "ad": "Pazar Yeri 1",
+    "enlem": 41.2246,
+    "boylam": 32.6572
+  },
+  {
+    "id": 289,
+    "kod": "Dk514",
+    "ad": "Pazar Yeri 2",
+    "enlem": 41.2245,
+    "boylam": 32.6574
+  },
+  {
+    "id": 290,
+    "kod": "Dk515",
+    "ad": "Pazar Yeri 3",
+    "enlem": 41.1843,
+    "boylam": 32.6112
+  },
+  {
+    "id": 291,
+    "kod": "Dk516",
+    "ad": "Pazar Yeri 4",
+    "enlem": 41.2096,
+    "boylam": 32.6203
+  },
+  {
+    "id": 292,
+    "kod": "Dk517",
+    "ad": "Pazar Yeri 5",
+    "enlem": 41.218,
+    "boylam": 32.6637
+  },
+  {
+    "id": 293,
+    "kod": "Dk518",
+    "ad": "Pazar Yeri Cami",
+    "enlem": 41.2179,
+    "boylam": 32.6652
+  },
+  {
+    "id": 294,
+    "kod": "Dk519",
+    "ad": "Pazar Yeri Cami Karşısı",
+    "enlem": 41.2183,
+    "boylam": 32.6652
+  },
+  {
+    "id": 295,
+    "kod": "Dk52",
+    "ad": "33 No Cd.. 3",
+    "enlem": 41.2285,
+    "boylam": 32.6536
+  },
+  {
+    "id": 296,
+    "kod": "Dk520",
+    "ad": "Perşembe Pazarı 1",
+    "enlem": 41.2338,
+    "boylam": 32.6579
+  },
+  {
+    "id": 297,
+    "kod": "Dk521",
+    "ad": "Perşembe Pazarı 2",
+    "enlem": 41.2336,
+    "boylam": 32.6578
+  },
+  {
+    "id": 298,
+    "kod": "Dk523",
+    "ad": "Polis Koleji 2",
+    "enlem": 41.1343,
+    "boylam": 32.6333
+  },
+  {
+    "id": 299,
+    "kod": "Dk524",
+    "ad": "PTT 1",
+    "enlem": 41.197,
+    "boylam": 32.6186
+  },
+  {
+    "id": 300,
+    "kod": "Dk525",
+    "ad": "PTT 2",
+    "enlem": 41.197,
+    "boylam": 32.6186
+  },
+  {
+    "id": 301,
+    "kod": "Dk526",
+    "ad": "Ramsey",
+    "enlem": 41.2213,
+    "boylam": 32.6966
+  },
+  {
+    "id": 302,
+    "kod": "Dk527",
+    "ad": "Rektörlük 1",
+    "enlem": 41.215,
+    "boylam": 32.6514
+  },
+  {
+    "id": 303,
+    "kod": "Dk528",
+    "ad": "Rektörlük 2",
+    "enlem": 41.2149,
+    "boylam": 32.6519
+  },
+  {
+    "id": 304,
+    "kod": "Dk529",
+    "ad": "Rüstem Paşa 1",
+    "enlem": 41.1822,
+    "boylam": 32.6129
+  },
+  {
+    "id": 305,
+    "kod": "Dk53",
+    "ad": "33 No Cd.. 4",
+    "enlem": 41.2286,
+    "boylam": 32.6536
+  },
+  {
+    "id": 306,
+    "kod": "Dk530",
+    "ad": "Rüstem Paşa 2",
+    "enlem": 41.1798,
+    "boylam": 32.6128
+  },
+  {
+    "id": 307,
+    "kod": "Dk531",
+    "ad": "Saka Koru Evleri 1",
+    "enlem": 41.2245,
+    "boylam": 32.7201
+  },
+  {
+    "id": 308,
+    "kod": "Dk533",
+    "ad": "Salı Pazarı 1",
+    "enlem": 41.1968,
+    "boylam": 32.605
+  },
+  {
+    "id": 309,
+    "kod": "Dk534",
+    "ad": "Salı Pazarı 2",
+    "enlem": 41.1969,
+    "boylam": 32.6049
+  },
+  {
+    "id": 310,
+    "kod": "Dk536",
+    "ad": "Salı Pazarı 4",
+    "enlem": 41.1875,
+    "boylam": 32.617
+  },
+  {
+    "id": 311,
+    "kod": "Dk537",
+    "ad": "Salı Pazarı Durağı",
+    "enlem": 41.205,
+    "boylam": 32.6287
+  },
+  {
+    "id": 312,
+    "kod": "Dk539",
+    "ad": "Sanayi",
+    "enlem": 41.212,
+    "boylam": 32.6456
+  },
+  {
+    "id": 313,
+    "kod": "Dk54",
+    "ad": "33 No Cd.. 5",
+    "enlem": 41.2269,
+    "boylam": 32.6552
+  },
+  {
+    "id": 314,
+    "kod": "Dk541",
+    "ad": "Sağlık Merkezi",
+    "enlem": 41.2274,
+    "boylam": 32.6632
+  },
+  {
+    "id": 315,
+    "kod": "Dk542",
+    "ad": "Sağlık Ocağı 1",
+    "enlem": 41.1908,
+    "boylam": 32.6136
+  },
+  {
+    "id": 316,
+    "kod": "Dk544",
+    "ad": "Sağlık Ocağı 3",
+    "enlem": 41.2181,
+    "boylam": 32.6683
+  },
+  {
+    "id": 317,
+    "kod": "Dk545",
+    "ad": "Selimiye Cami 1",
+    "enlem": 41.2168,
+    "boylam": 32.6316
+  },
+  {
+    "id": 318,
+    "kod": "Dk546",
+    "ad": "Selimiye Cami 2",
+    "enlem": 41.2169,
+    "boylam": 32.6314
+  },
+  {
+    "id": 319,
+    "kod": "Dk547",
+    "ad": "Sena Apt. 1",
+    "enlem": 41.2382,
+    "boylam": 32.6576
+  },
+  {
+    "id": 320,
+    "kod": "Dk549",
+    "ad": "Seyran Durak",
+    "enlem": 41.2354,
+    "boylam": 32.6532
+  },
+  {
+    "id": 321,
+    "kod": "Dk55",
+    "ad": "33 No Cd.. 6",
+    "enlem": 41.2271,
+    "boylam": 32.6552
+  },
+  {
+    "id": 322,
+    "kod": "Dk550",
+    "ad": "SGK",
+    "enlem": 41.1929,
+    "boylam": 32.6112
+  },
+  {
+    "id": 323,
+    "kod": "Dk551",
+    "ad": "Sosyal Tesis",
+    "enlem": 41.2002,
+    "boylam": 32.6177
+  },
+  {
+    "id": 324,
+    "kod": "Dk552",
+    "ad": "Soğuksu Cami",
+    "enlem": 41.189,
+    "boylam": 32.6013
+  },
+  {
+    "id": 325,
+    "kod": "Dk555",
+    "ad": "Soğuksu Merkez 1",
+    "enlem": 41.1888,
+    "boylam": 32.6013
+  },
+  {
+    "id": 326,
+    "kod": "Dk557",
+    "ad": "Soğuksu Merkez 3",
+    "enlem": 41.1898,
+    "boylam": 32.6028
+  },
+  {
+    "id": 327,
+    "kod": "Dk558",
+    "ad": "Soğuksu Merkez 4",
+    "enlem": 41.19,
+    "boylam": 32.6024
+  },
+  {
+    "id": 328,
+    "kod": "Dk559",
+    "ad": "Soğuksu Muradiye Cami Sökeler",
+    "enlem": 41.1911,
+    "boylam": 32.5985
+  },
+  {
+    "id": 329,
+    "kod": "Dk56",
+    "ad": "36. Cd.. 1",
+    "enlem": 41.2345,
+    "boylam": 32.6554
+  },
+  {
+    "id": 330,
+    "kod": "Dk560",
+    "ad": "Soğuksu Spor Salonu 1",
+    "enlem": 41.1954,
+    "boylam": 32.6038
+  },
+  {
+    "id": 331,
+    "kod": "Dk561",
+    "ad": "Soğuksu Spor Salonu 2",
+    "enlem": 41.1955,
+    "boylam": 32.6036
+  },
+  {
+    "id": 332,
+    "kod": "Dk562",
+    "ad": "Soğuksu Çeşme 1",
+    "enlem": 41.1901,
+    "boylam": 32.5985
+  },
+  {
+    "id": 333,
+    "kod": "Dk563",
+    "ad": "Soğuksu Çeşme 2",
+    "enlem": 41.1901,
+    "boylam": 32.5985
+  },
+  {
+    "id": 334,
+    "kod": "Dk564",
+    "ad": "Sporcu Fabrikası Durağı 1",
+    "enlem": 41.2431,
+    "boylam": 32.6583
+  },
+  {
+    "id": 335,
+    "kod": "Dk565",
+    "ad": "Sporcu Fabrikası Durağı 2",
+    "enlem": 41.2432,
+    "boylam": 32.6582
+  },
+  {
+    "id": 336,
+    "kod": "Dk566",
+    "ad": "Su Deposu 1",
+    "enlem": 41.2316,
+    "boylam": 32.6594
+  },
+  {
+    "id": 337,
+    "kod": "Dk569",
+    "ad": "Ş. U. Aytekin Durağı 1",
+    "enlem": 41.179,
+    "boylam": 32.6168
+  },
+  {
+    "id": 338,
+    "kod": "Dk571",
+    "ad": "Şahin Tepesi",
+    "enlem": 41.2341,
+    "boylam": 32.6529
+  },
+  {
+    "id": 339,
+    "kod": "Dk572",
+    "ad": "Şapka",
+    "enlem": 41.2008,
+    "boylam": 32.6193
+  },
+  {
+    "id": 340,
+    "kod": "Dk573",
+    "ad": "Şehriyar",
+    "enlem": 41.2346,
+    "boylam": 32.6663
+  },
+  {
+    "id": 341,
+    "kod": "Dk574",
+    "ad": "Şehir Parkı 1",
+    "enlem": 41.2,
+    "boylam": 32.6254
+  },
+  {
+    "id": 342,
+    "kod": "Dk575",
+    "ad": "Şehir Parkı 2",
+    "enlem": 41.2,
+    "boylam": 32.625
+  },
+  {
+    "id": 343,
+    "kod": "Dk576",
+    "ad": "Şehit Gazi Derneği",
+    "enlem": 41.1996,
+    "boylam": 32.6271
+  },
+  {
+    "id": 344,
+    "kod": "Dk577",
+    "ad": "Şehit M. Dinçel Okul 1",
+    "enlem": 41.2313,
+    "boylam": 32.6563
+  },
+  {
+    "id": 345,
+    "kod": "Dk579",
+    "ad": "Şifa Sitesi",
+    "enlem": 41.2344,
+    "boylam": 32.6593
+  },
+  {
+    "id": 346,
+    "kod": "Dk58",
+    "ad": "36. Cd.. 3",
+    "enlem": 41.2333,
+    "boylam": 32.6574
+  },
+  {
+    "id": 347,
+    "kod": "Dk580",
+    "ad": "Şirinevler Cami 1",
+    "enlem": 41.2107,
+    "boylam": 32.6213
+  },
+  {
+    "id": 348,
+    "kod": "Dk581",
+    "ad": "Şirinevler Cami 2",
+    "enlem": 41.2109,
+    "boylam": 32.6211
+  },
+  {
+    "id": 349,
+    "kod": "Dk582",
+    "ad": "Tarım",
+    "enlem": 41.2001,
+    "boylam": 32.6277
+  },
+  {
+    "id": 350,
+    "kod": "Dk583",
+    "ad": "Taşkent Durağı",
+    "enlem": 41.1988,
+    "boylam": 32.6261
+  },
+  {
+    "id": 351,
+    "kod": "Dk584",
+    "ad": "Taşkent KYK",
+    "enlem": 41.2024,
+    "boylam": 32.6263
+  },
+  {
+    "id": 352,
+    "kod": "Dk585",
+    "ad": "Telekom",
+    "enlem": 41.1972,
+    "boylam": 32.6177
+  },
+  {
+    "id": 353,
+    "kod": "Dk587",
+    "ad": "Terminal 1",
+    "enlem": 41.1966,
+    "boylam": 32.6244
+  },
+  {
+    "id": 354,
+    "kod": "Dk588",
+    "ad": "Terminal 2",
+    "enlem": 41.1965,
+    "boylam": 32.6251
+  },
+  {
+    "id": 355,
+    "kod": "Dk589",
+    "ad": "Tevfik Fikret Cd.. 1",
+    "enlem": 41.1809,
+    "boylam": 32.6172
+  },
+  {
+    "id": 356,
+    "kod": "Dk59",
+    "ad": "36. Cd.. 4",
+    "enlem": 41.2336,
+    "boylam": 32.6575
+  },
+  {
+    "id": 357,
+    "kod": "Dk591",
+    "ad": "Tevfik Fikret Cd.. Yıldız 1",
+    "enlem": 41.1826,
+    "boylam": 32.6173
+  },
+  {
+    "id": 358,
+    "kod": "Dk593",
+    "ad": "Toplu Taşıma Merkezi 1",
+    "enlem": 41.2252,
+    "boylam": 32.6671
+  },
+  {
+    "id": 359,
+    "kod": "Dk594",
+    "ad": "Toplu Taşıma Merkezi 2",
+    "enlem": 41.2252,
+    "boylam": 32.6672
+  },
+  {
+    "id": 360,
+    "kod": "Dk596",
+    "ad": "Tuna Sürmen Park",
+    "enlem": 41.2093,
+    "boylam": 32.6233
+  },
+  {
+    "id": 361,
+    "kod": "Dk597",
+    "ad": "TV Verici 1",
+    "enlem": 41.1876,
+    "boylam": 32.6098
+  },
+  {
+    "id": 362,
+    "kod": "Dk598",
+    "ad": "TV Verici 2",
+    "enlem": 41.1883,
+    "boylam": 32.6092
+  },
+  {
+    "id": 363,
+    "kod": "Dk599",
+    "ad": "Tüfekçi Bakkal 1",
+    "enlem": 41.2021,
+    "boylam": 32.6099
+  },
+  {
+    "id": 364,
+    "kod": "Dk60",
+    "ad": "40 No Sk.. Yağmur Sitesi C Blok",
+    "enlem": 41.2318,
+    "boylam": 32.6525
+  },
+  {
+    "id": 365,
+    "kod": "Dk600",
+    "ad": "Tüfekçi Bakkal 2",
+    "enlem": 41.2021,
+    "boylam": 32.6097
+  },
+  {
+    "id": 366,
+    "kod": "Dk601",
+    "ad": "Ticaret Merkezi",
+    "enlem": 41.2095,
+    "boylam": 32.6205
+  },
+  {
+    "id": 367,
+    "kod": "Dk602",
+    "ad": "Ulu Cami 1",
+    "enlem": 41.231,
+    "boylam": 32.6668
+  },
+  {
+    "id": 368,
+    "kod": "Dk603",
+    "ad": "Ulu Cami 2",
+    "enlem": 41.231,
+    "boylam": 32.6668
+  },
+  {
+    "id": 369,
+    "kod": "Dk604",
+    "ad": "Ulubatlı Hasan Cd.. 1",
+    "enlem": 41.2106,
+    "boylam": 32.6072
+  },
+  {
+    "id": 370,
+    "kod": "Dk605",
+    "ad": "Ulubatlı Hasan Cd.. 2",
+    "enlem": 41.2073,
+    "boylam": 32.6097
+  },
+  {
+    "id": 371,
+    "kod": "Dk607",
+    "ad": "Ünsal Bozkurt Apt.",
+    "enlem": 41.1811,
+    "boylam": 32.6142
+  },
+  {
+    "id": 372,
+    "kod": "Dk608",
+    "ad": "Üniversite Cami 1",
+    "enlem": 41.2114,
+    "boylam": 32.6548
+  },
+  {
+    "id": 373,
+    "kod": "Dk609",
+    "ad": "Üniversite Cami 2",
+    "enlem": 41.2113,
+    "boylam": 32.6551
+  },
+  {
+    "id": 374,
+    "kod": "Dk61",
+    "ad": "40 No Sk.. Yağmur Sitesi C Blok 2",
+    "enlem": 41.2319,
+    "boylam": 32.6525
+  },
+  {
+    "id": 375,
+    "kod": "Dk610",
+    "ad": "Üç Nisan 1",
+    "enlem": 41.2024,
+    "boylam": 32.6247
+  },
+  {
+    "id": 376,
+    "kod": "Dk611",
+    "ad": "Üç Nisan 2",
+    "enlem": 41.2024,
+    "boylam": 32.6244
+  },
+  {
+    "id": 377,
+    "kod": "Dk613",
+    "ad": "Valilik Karşısı",
+    "enlem": 41.2054,
+    "boylam": 32.633
+  },
+  {
+    "id": 378,
+    "kod": "Dk614",
+    "ad": "Valilik Önü",
+    "enlem": 41.2057,
+    "boylam": 32.6341
+  },
+  {
+    "id": 379,
+    "kod": "Dk615",
+    "ad": "Vatan Sitesi",
+    "enlem": 41.2088,
+    "boylam": 32.6242
+  },
+  {
+    "id": 380,
+    "kod": "Dk616",
+    "ad": "Verem Savaş",
+    "enlem": 41.1956,
+    "boylam": 32.6067
+  },
+  {
+    "id": 381,
+    "kod": "Dk619",
+    "ad": "Veysel Karani Sk.. 1",
+    "enlem": 41.2023,
+    "boylam": 32.6054
+  },
+  {
+    "id": 382,
+    "kod": "Dk620",
+    "ad": "Veysel Karani Sk.. 2",
+    "enlem": 41.2023,
+    "boylam": 32.6055
+  },
+  {
+    "id": 383,
+    "kod": "Dk621",
+    "ad": "Veysel Karani Sk.. 3",
+    "enlem": 41.2033,
+    "boylam": 32.6064
+  },
+  {
+    "id": 384,
+    "kod": "Dk622",
+    "ad": "Veysel Karani Sk.. 4",
+    "enlem": 41.2032,
+    "boylam": 32.6064
+  },
+  {
+    "id": 385,
+    "kod": "Dk624",
+    "ad": "Y. Kızılcaören 1",
+    "enlem": 41.1498,
+    "boylam": 32.6652
+  },
+  {
+    "id": 386,
+    "kod": "Dk626",
+    "ad": "Yabancı Diller 1",
+    "enlem": 41.2127,
+    "boylam": 32.6526
+  },
+  {
+    "id": 387,
+    "kod": "Dk627",
+    "ad": "Yabancı Diller 2",
+    "enlem": 41.2126,
+    "boylam": 32.653
+  },
+  {
+    "id": 388,
+    "kod": "Dk628",
+    "ad": "Yaylakent",
+    "enlem": 41.1808,
+    "boylam": 32.611
+  },
+  {
+    "id": 389,
+    "kod": "Dk629",
+    "ad": "Yazlık Sinema",
+    "enlem": 41.2027,
+    "boylam": 32.6179
+  },
+  {
+    "id": 390,
+    "kod": "Dk63",
+    "ad": "5000 Evler Giriş",
+    "enlem": 41.2247,
+    "boylam": 32.6605
+  },
+  {
+    "id": 391,
+    "kod": "Dk630",
+    "ad": "Yenişehir Cami",
+    "enlem": 41.198,
+    "boylam": 32.6224
+  },
+  {
+    "id": 392,
+    "kod": "Dk631",
+    "ad": "Yeşil Mh.. Cami Altı",
+    "enlem": 41.2029,
+    "boylam": 32.6294
+  },
+  {
+    "id": 393,
+    "kod": "Dk632",
+    "ad": "Yıldız 1",
+    "enlem": 41.2055,
+    "boylam": 32.6585
+  },
+  {
+    "id": 394,
+    "kod": "Dk633",
+    "ad": "Yıldız 2",
+    "enlem": 41.2055,
+    "boylam": 32.6587
+  },
+  {
+    "id": 395,
+    "kod": "Dk637",
+    "ad": "Yıldız Cd.. 2 2",
+    "enlem": 41.1849,
+    "boylam": 32.6164
+  },
+  {
+    "id": 396,
+    "kod": "Dk639",
+    "ad": "Yıldız Cd.. 3 2",
+    "enlem": 41.1833,
+    "boylam": 32.6158
+  },
+  {
+    "id": 397,
+    "kod": "Dk64",
+    "ad": "5000 Evler Hastane 1",
+    "enlem": 41.234,
+    "boylam": 32.6641
+  },
+  {
+    "id": 398,
+    "kod": "Dk641",
+    "ad": "Yıldız Cd.. 4 2",
+    "enlem": 41.1821,
+    "boylam": 32.6155
+  },
+  {
+    "id": 399,
+    "kod": "Dk643",
+    "ad": "Yıldız Cd.. 5 2",
+    "enlem": 41.1798,
+    "boylam": 32.6159
+  },
+  {
+    "id": 400,
+    "kod": "Dk645",
+    "ad": "Yıldız Cd.. 6 2",
+    "enlem": 41.1776,
+    "boylam": 32.6138
+  },
+  {
+    "id": 401,
+    "kod": "Dk647",
+    "ad": "Yıldız Cd.. 7 2",
+    "enlem": 41.1767,
+    "boylam": 32.6136
+  },
+  {
+    "id": 402,
+    "kod": "Dk65",
+    "ad": "5000 Evler Hastane 2",
+    "enlem": 41.2342,
+    "boylam": 32.6641
+  },
+  {
+    "id": 403,
+    "kod": "Dk650",
+    "ad": "Yunus Emre Cami",
+    "enlem": 41.2219,
+    "boylam": 32.671
+  },
+  {
+    "id": 404,
+    "kod": "Dk651",
+    "ad": "Yunus Emre Okul 1",
+    "enlem": 41.2233,
+    "boylam": 32.6699
+  },
+  {
+    "id": 405,
+    "kod": "Dk652",
+    "ad": "Yunus Emre Okul 2",
+    "enlem": 41.2234,
+    "boylam": 32.6697
+  },
+  {
+    "id": 406,
+    "kod": "Dk653",
+    "ad": "Yunus Emre Okul 3",
+    "enlem": 41.2233,
+    "boylam": 32.6709
+  },
+  {
+    "id": 407,
+    "kod": "Dk654",
+    "ad": "Yunus Emre Okul 4",
+    "enlem": 41.2233,
+    "boylam": 32.6708
+  },
+  {
+    "id": 408,
+    "kod": "Dk656",
+    "ad": "Zobran Köyü Durağı 1",
+    "enlem": 41.1284,
+    "boylam": 32.6345
+  },
+  {
+    "id": 409,
+    "kod": "Dk657",
+    "ad": "Zobran Köyü Durağı 2",
+    "enlem": 41.1288,
+    "boylam": 32.6334
+  },
+  {
+    "id": 410,
+    "kod": "Dk658",
+    "ad": "Zobran Köyü Çeşme Durağı 1",
+    "enlem": 41.1288,
+    "boylam": 32.6334
+  },
+  {
+    "id": 411,
+    "kod": "Dk66",
+    "ad": "5000 Evler Karakol 1",
+    "enlem": 41.2281,
+    "boylam": 32.6651
+  },
+  {
+    "id": 412,
+    "kod": "Dk660",
+    "ad": "Zobran Yolu TOKİ Şok 1",
+    "enlem": 41.167,
+    "boylam": 32.6215
+  },
+  {
+    "id": 413,
+    "kod": "Dk662",
+    "ad": "Zopran 1",
+    "enlem": 41.1262,
+    "boylam": 32.6353
+  },
+  {
+    "id": 414,
+    "kod": "Dk664",
+    "ad": "Ziya Kent 1",
+    "enlem": 41.2069,
+    "boylam": 32.629
+  },
+  {
+    "id": 415,
+    "kod": "Dk666",
+    "ad": "Ziya Paşa",
+    "enlem": 41.1826,
+    "boylam": 32.6138
+  },
+  {
+    "id": 416,
+    "kod": "Dk667",
+    "ad": "708 No Cd..",
+    "enlem": 41.1792,
+    "boylam": 32.6197
+  },
+  {
+    "id": 417,
+    "kod": "Dk668",
+    "ad": "Bahçelievler 11",
+    "enlem": 41.1802,
+    "boylam": 32.6206
+  },
+  {
+    "id": 418,
+    "kod": "Dk67",
+    "ad": "5000 Evler Karakol 2",
+    "enlem": 41.2281,
+    "boylam": 32.665
+  },
+  {
+    "id": 419,
+    "kod": "Dk68",
+    "ad": "5000 Evler TOKİ 1",
+    "enlem": 41.2351,
+    "boylam": 32.6629
+  },
+  {
+    "id": 420,
+    "kod": "Dk69",
+    "ad": "5000 Evler TOKİ 2",
+    "enlem": 41.2349,
+    "boylam": 32.6633
+  },
+  {
+    "id": 421,
+    "kod": "Dk7",
+    "ad": "100. Yıl SYM 1",
+    "enlem": 41.2261,
+    "boylam": 32.668
+  },
+  {
+    "id": 422,
+    "kod": "Dk71",
+    "ad": "5000 Evler Yıldız 2",
+    "enlem": 41.2328,
+    "boylam": 32.6647
+  },
+  {
+    "id": 423,
+    "kod": "Dk72",
+    "ad": "5000 Evler Çıkış",
+    "enlem": 41.2247,
+    "boylam": 32.6601
+  },
+  {
+    "id": 424,
+    "kod": "Dk79",
+    "ad": "63 No Cd.. Hasret Durağı",
+    "enlem": 41.2342,
+    "boylam": 32.6528
+  },
+  {
+    "id": 425,
+    "kod": "Dk8",
+    "ad": "100. Yıl SYM 2",
+    "enlem": 41.226,
+    "boylam": 32.6681
+  },
+  {
+    "id": 426,
+    "kod": "Dk80",
+    "ad": "63 No Cd.. Park Flora Sitesi",
+    "enlem": 41.2406,
+    "boylam": 32.6554
+  },
+  {
+    "id": 427,
+    "kod": "Dk81",
+    "ad": "63 No Park 1",
+    "enlem": 41.2386,
+    "boylam": 32.6552
+  },
+  {
+    "id": 428,
+    "kod": "Dk83",
+    "ad": "63. Sk.. 1",
+    "enlem": 41.237,
+    "boylam": 32.6547
+  },
+  {
+    "id": 429,
+    "kod": "Dk85",
+    "ad": "64 Evler 1",
+    "enlem": 41.2182,
+    "boylam": 32.6614
+  },
+  {
+    "id": 430,
+    "kod": "Dk86",
+    "ad": "64 Evler 2",
+    "enlem": 41.218,
+    "boylam": 32.6608
+  },
+  {
+    "id": 431,
+    "kod": "Dk88",
+    "ad": "79 No Cd.. 89 No Sk.. Kavşağı 1",
+    "enlem": 41.2422,
+    "boylam": 32.6555
+  },
+  {
+    "id": 432,
+    "kod": "Dk9",
+    "ad": "1002. Cd.. 1",
+    "enlem": 41.217,
+    "boylam": 32.6608
+  },
+  {
+    "id": 433,
+    "kod": "Dk90",
+    "ad": "79 No Cd.. Otay Sitesi Durağı 1",
+    "enlem": 41.2382,
+    "boylam": 32.651
+  },
+  {
+    "id": 434,
+    "kod": "Dk92",
+    "ad": "79 No Cd.. Tek Yapı Kapullu Kavşağı 1",
+    "enlem": 41.2404,
+    "boylam": 32.6509
+  },
+  {
+    "id": 435,
+    "kod": "Dk94",
+    "ad": "79 No Cd.. Çebioğlu Dündarlar Apt. 1",
+    "enlem": 41.2369,
+    "boylam": 32.6513
+  },
+  {
+    "id": 436,
+    "kod": "Dk97",
+    "ad": "901. Sk.. 2",
+    "enlem": 41.2141,
+    "boylam": 32.6296
+  },
+  {
+    "id": 437,
+    "kod": "Dk98",
+    "ad": "A. Gazi Lisesi 1",
+    "enlem": 41.177,
+    "boylam": 32.6157
+  },
+  {
+    "id": 438,
+    "kod": "DK132",
+    "ad": "ANAYASA OKUL 1",
+    "enlem": 41.2041,
+    "boylam": 32.6263
+  },
+  {
+    "id": 439,
+    "kod": "DK301",
+    "ad": "Eski Tabur 1",
+    "enlem": 41.1872,
+    "boylam": 32.6384
+  },
+  {
+    "id": 440,
+    "kod": "DK554",
+    "ad": "Soğuksu KYK",
+    "enlem": 41.1861,
+    "boylam": 32.5991
+  }
+]
