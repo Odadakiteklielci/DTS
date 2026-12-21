@@ -34,7 +34,8 @@ const db = getFirestore(app, firebaseConfig.firestoreDatabaseId);
 
 async function startServer() {
   const expressApp = express();
-  const PORT = 3000;
+  // Hosting platforms such as Heroku choose the port through the PORT variable
+  const PORT = Number(process.env.PORT) || 3000;
 
   // 1. Initialize Dynamic Routes from Firestore
   try {
