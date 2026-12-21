@@ -211,7 +211,7 @@ export const registerUser = async (user: FirebaseUser, username: string, display
       email: user.email || '',
       displayName: displayName || user.displayName || '',
       username: username.toLowerCase(),
-      role: (username.toLowerCase() === 'adminimben78' || user.email?.toLowerCase() === 'harunreis01@gmail.com') ? 'super_admin' : role,
+      role: (user.email?.toLowerCase() === 'harunreis01@gmail.com') ? 'super_admin' : role,
       createdAt: Date.now(),
       photoURL: photoURL || user.photoURL || ''
     };

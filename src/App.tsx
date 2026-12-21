@@ -1606,8 +1606,8 @@ useEffect(() => {
     fetchAllGeometries();
   }, [selectedRouteId]);
 
-  const isUserAdmin = user?.role === 'admin' || user?.role === 'super_admin' || user?.username === 'adminimben78' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com';
-  const isUserSuperAdmin = user?.role === 'super_admin' || user?.username === 'adminimben78' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com';
+  const isUserAdmin = user?.role === 'admin' || user?.role === 'super_admin' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com';
+  const isUserSuperAdmin = user?.role === 'super_admin' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com';
   const currentUserRole = isUserSuperAdmin ? 'super_admin' : (isUserAdmin ? 'admin' : 'passenger');
   const isUserDriver = user?.role === 'driver' && !isUserSuperAdmin;
   const isUserPassenger = user?.role === 'passenger';
@@ -1617,12 +1617,12 @@ useEffect(() => {
 
   // Cleanup and Auto-tab for Admin
   useEffect(() => {
-    if (isUserAdmin && !hasCleanedUp.current && (user?.username === 'adminimben78' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com')) {
+    if (isUserAdmin && !hasCleanedUp.current && (firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com')) {
       cleanupDuplicateAdmins();
       hasCleanedUp.current = true;
     }
     
-    if (isUserAdmin && !hasRedirected.current && (user?.username === 'adminimben78' || firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com')) {
+    if (isUserAdmin && !hasRedirected.current && (firebaseUser?.email?.toLowerCase() === 'harunreis01@gmail.com')) {
       if (activeTab === 'map') {
         setActiveTab('admin');
         hasRedirected.current = true;
@@ -3103,7 +3103,7 @@ function UserManagementModal({
               <div key={u.uid} className="bg-white border border-gray-100 rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-3 sm:gap-4">
                   <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center font-bold text-base sm:text-lg shrink-0 ${
-                    u.role === 'super_admin' || u.username === 'adminimben78' ? 'bg-indigo-100 text-indigo-600 border-2 border-indigo-200' :
+                    u.role === 'super_admin' ? 'bg-indigo-100 text-indigo-600 border-2 border-indigo-200' :
                     u.role === 'admin' ? 'bg-purple-100 text-purple-600' : 
                     u.role === 'driver' ? 'bg-blue-100 text-blue-600' : 
                     'bg-emerald-100 text-emerald-600'
@@ -3115,22 +3115,22 @@ function UserManagementModal({
                     <p className="text-[10px] sm:text-xs text-gray-500 truncate">@{u.username} • {u.email}</p>
                     <div className="mt-1 flex items-center gap-2">
                       <span className={`text-[9px] sm:text-[10px] font-bold uppercase px-2 py-0.5 rounded-full ${
-                        u.role === 'super_admin' || u.username === 'adminimben78' ? 'bg-indigo-100 text-indigo-600' :
+                        u.role === 'super_admin' ? 'bg-indigo-100 text-indigo-600' :
                         u.role === 'admin' ? 'bg-purple-100 text-purple-600' : 
                         u.role === 'driver' ? 'bg-blue-100 text-blue-600' : 
                         'bg-emerald-100 text-emerald-600'
                       }`}>
-                        {u.role === 'super_admin' || u.username === 'adminimben78' ? 'Süper Yönetici' : u.role === 'admin' ? 'Yönetici' : u.role === 'driver' ? 'Şoför' : 'Yolcu'}
+                        {u.role === 'super_admin' ? 'Süper Yönetici' : u.role === 'admin' ? 'Yönetici' : u.role === 'driver' ? 'Şoför' : 'Yolcu'}
                       </span>
                     </div>
                   </div>
                 </div>
 
                   <div className="flex items-center gap-2 sm:justify-end">
-                  {(currentUserRole === 'super_admin' || (currentUserRole === 'admin' && u.role !== 'admin' && u.role !== 'super_admin' && u.username !== 'adminimben78')) ? (
+                  {(currentUserRole === 'super_admin' || (currentUserRole === 'admin' && u.role !== 'admin' && u.role !== 'super_admin')) ? (
                     <select 
                       value={u.role}
-                      disabled={u.role === 'super_admin' || u.username === 'adminimben78'}
+                      disabled={u.role === 'super_admin'}
                       onChange={async (e) => {
                         const newRole = e.target.value as UserRole;
                         try {
@@ -3141,7 +3141,7 @@ function UserManagementModal({
                         }
                       }}
                       className={`w-full sm:w-auto text-xs font-bold bg-gray-50 border border-gray-200 rounded-lg px-3 py-2 outline-none focus:border-emerald-500 transition-colors ${
-                        (u.role === 'super_admin' || u.username === 'adminimben78') ? 'opacity-50 cursor-not-allowed' : ''
+                        (u.role === 'super_admin') ? 'opacity-50 cursor-not-allowed' : ''
                       }`}
                     >
                       <option value="passenger">Yolcu</option>
@@ -3151,11 +3151,11 @@ function UserManagementModal({
                     </select>
                   ) : (
                     <div className="w-full sm:w-auto text-xs font-bold bg-gray-50 border border-gray-100 rounded-lg px-4 py-2 text-gray-500">
-                      {u.role === 'super_admin' || u.username === 'adminimben78' ? 'Süper Yönetici' : u.role === 'admin' ? 'Yönetici' : u.role === 'driver' ? 'Şoför' : 'Yolcu'}
+                      {u.role === 'super_admin' ? 'Süper Yönetici' : u.role === 'admin' ? 'Yönetici' : u.role === 'driver' ? 'Şoför' : 'Yolcu'}
                     </div>
                   )}
 
-                  {currentUserRole === 'super_admin' && u.role !== 'super_admin' && u.username !== 'adminimben78' && (
+                  {currentUserRole === 'super_admin' && u.role !== 'super_admin' && (
                     <button 
                       onClick={() => onDeleteUser(u)}
                       className="p-2 text-red-500 hover:bg-red-50 rounded-lg transition-colors"
@@ -3302,7 +3302,7 @@ const Header = React.memo(function Header({
             <div className="flex flex-col items-end">
               <p className="text-[10px] md:text-[12px] font-bold text-gray-900 leading-tight group-hover:text-emerald-600 transition-colors">{user.displayName}</p>
               <p className="text-[8px] md:text-[9px] text-emerald-600 font-bold uppercase tracking-wider">
-                @{user.username} • {user.role === 'super_admin' || user.username === 'adminimben78' ? 'Süper Yönetici' : user.role === 'driver' ? 'Şoför' : user.role === 'admin' ? 'Yönetici' : 'Yolcu'}
+                @{user.username} • {user.role === 'super_admin' ? 'Süper Yönetici' : user.role === 'driver' ? 'Şoför' : user.role === 'admin' ? 'Yönetici' : 'Yolcu'}
               </p>
             </div>
             <div className="w-8 h-8 md:w-9 md:h-9 rounded-full overflow-hidden bg-emerald-50 border-2 border-white shadow-sm group-hover:border-emerald-500 transition-all shrink-0">

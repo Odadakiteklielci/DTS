@@ -43,11 +43,42 @@ service cloud.firestore {
       return isAuthenticated() && request.auth.uid == userId;
     }
     
+    // Lower-cased email of the signed-in user ('' if the account has none)
+    function myEmail() {
+      return request.auth.token.get('email', '').lower();
+    }
+
+    // The same spellings of an email the app checks in pre_authorized_roles
+    // (gmail.com / googlemail.com, with and without dots).
+    function emailVariants(e) {
+      let parts = e.split('@');
+      let local = parts[0];
+      let domain = parts.size() > 1 ? parts[1] : '';
+      let other = domain == 'gmail.com' ? 'googlemail.com' : 'gmail.com';
+      let noDots = local.replace('\\.', '');
+      return (domain == 'gmail.com' || domain == 'googlemail.com')
+        ? [e, local + '@' + other, noDots + '@' + domain, noDots + '@' + other]
+        : [e];
+    }
+
+    function preAuthRoleAt(id, role) {
+      return exists(/databases/$(database)/documents/pre_authorized_roles/$(id)) &&
+             get(/databases/$(database)/documents/pre_authorized_roles/$(id)).data.role == role;
+    }
+
+    // True when an admin pre-assigned this role to the signed-in user's email
+    function hasPreAuthRole(role) {
+      let v = emailVariants(myEmail());
+      return myEmail() != '' &&
+             (preAuthRoleAt(v[0], role) ||
+              (v.size() > 1 && (preAuthRoleAt(v[1], role) || preAuthRoleAt(v[2], role) || preAuthRoleAt(v[3], role))));
+    }
+
     function isSuperAdmin() {
-      return isAuthenticated() && 
+      return isAuthenticated() &&
         (
           (request.auth.uid == "FdC11Sbq4vdiSVlp7l7aXW7AW683") ||
-          (request.auth.token.email.lower() == "harunreis01@gmail.com") ||
+          (myEmail() == "harunreis01@gmail.com") ||
           (exists(/databases/$(database)/documents/users/$(request.auth.uid)) && 
            get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'super_admin')
         );
@@ -194,20 +225,35 @@ service cloud.firestore {
     // Vehicle Claims
     match /vehicleClaims/{vehicleId} {
       allow read, get, list: if true;
-      allow create, update: if isAuthenticated() && 
+      // A driver may only create a claim in their own name
+      allow create: if isAuthenticated() &&
                     isValidVehicleClaim(request.resource.data) &&
                     (request.resource.data.driverId == request.auth.uid || isAdmin());
-      // Highly permissive delete for claims to prevent stuck vehicles
-      allow delete: if isAuthenticated();
+      // ...and only change a claim that is already theirs
+      allow update: if isAuthenticated() &&
+                    isValidVehicleClaim(request.resource.data) &&
+                    ((resource.data.driverId == request.auth.uid && request.resource.data.driverId == request.auth.uid) || isAdmin());
+      // Drivers release their own claims; admins can clear any stuck claim.
+      // Deleting a document that does not exist is allowed (the app does this on release).
+      allow delete: if isAuthenticated() &&
+                    (resource == null || resource.data.driverId == request.auth.uid || isAdmin());
     }
 
-    // Vehicle Overrides
+    // True when the signed-in driver holds the claim on this vehicle, before or after this write
+    function hasClaimOn(vId) {
+      let p = /databases/$(database)/documents/vehicleClaims/$(request.auth.uid);
+      return (exists(p) && get(p).data.vehicleId == vId) ||
+             (existsAfter(p) && getAfter(p).data.vehicleId == vId);
+    }
+
+    // Vehicle Overrides (manual passenger count): only the driver of that vehicle or an admin
     match /vehicleOverrides/{vehicleId} {
       allow read, get, list: if true;
-      allow create, update: if isAuthenticated() && 
-                               isValidVehicleOverride(request.resource.data);
-      // Highly permissive delete for overrides
-      allow delete: if isAuthenticated();
+      allow create, update: if isAuthenticated() &&
+                               isValidVehicleOverride(request.resource.data) &&
+                               (hasClaimOn(request.resource.data.vehicleId) || isAdmin());
+      allow delete: if isAuthenticated() &&
+                    (resource == null || hasClaimOn(resource.data.vehicleId) || isAdmin());
     }
 
     // Connection Test
@@ -234,21 +280,37 @@ service cloud.firestore {
 
     // User Profiles
     match /users/{userId} {
-      allow get: if isOwner(userId) || isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com");
-      allow list: if isAuthenticated(); // Allow authenticated users to list for leaderboard/admin purposes
-      
-      allow create: if isOwner(userId) && isValidUser(request.resource.data);
-      
-      allow update: if (isOwner(userId) || isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com")) && 
-                     isValidUser(request.resource.data);
+      allow get: if isOwner(userId) || isAdmin();
+      // Only admins may list every user (the list holds emails)
+      allow list: if isAdmin();
 
-      allow delete: if isAdmin() || (isAuthenticated() && request.auth.token.email.lower() == "harunreis01@gmail.com");
+      // New users start as passengers, unless an admin pre-assigned them a role
+      allow create: if isOwner(userId) && isValidUser(request.resource.data) &&
+                     request.resource.data.uid == userId &&
+                     (request.resource.data.role == 'passenger' ||
+                      isSuperAdmin() ||
+                      hasPreAuthRole(request.resource.data.role));
+
+      // Users may edit their own profile, but never their own role
+      allow update: if isValidUser(request.resource.data) &&
+                     request.resource.data.uid == resource.data.uid &&
+                     (isSuperAdmin() ||
+                      (isOwner(userId) && request.resource.data.role == resource.data.role) ||
+                      // Admins may manage passengers and drivers, but cannot create or demote admins
+                      (isAdmin() &&
+                       !(resource.data.role in ['admin', 'super_admin']) &&
+                       !(request.resource.data.role in ['admin', 'super_admin'])));
+
+      allow delete: if isAdmin();
     }
 
     // Username Uniqueness
     match /usernames/{username} {
       allow read, get, list: if true;
-      allow create, update: if isAuthenticated();
+      // You can only claim a free username for yourself, and only change your own
+      allow create: if isAuthenticated() && request.resource.data.uid == request.auth.uid;
+      allow update: if isAuthenticated() &&
+                    ((resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid) || isAdmin());
       allow delete: if isAdmin() || (isAuthenticated() && resource.data.uid == request.auth.uid);
     }
 
@@ -256,9 +318,9 @@ service cloud.firestore {
     match /pre_authorized_roles/{email} {
       // Allow a user to read their own pre-authorized role (including variants), or allow admins to read all
       // We use 'get' to allow the user to check specific variants without listing all
-      allow get: if isAuthenticated();
-      allow list: if isAdmin() || (isAuthenticated() && request.auth.token.get('email', '').lower() == "harunreis01@gmail.com");
-      allow write: if isAdmin() || (isAuthenticated() && request.auth.token.get('email', '').lower() == "harunreis01@gmail.com");
+      allow get: if isAdmin() || (isAuthenticated() && myEmail() != '' && email in emailVariants(myEmail()));
+      allow list: if isAdmin();
+      allow write: if isAdmin();
     }
 
     // Vehicle Locations
@@ -291,7 +353,8 @@ service cloud.firestore {
     // Simulation History
     match /simulation_history/{id} {
       allow read, get, list: if true; // Allow API to fetch history
-      allow write: if true && isValidSimulationHistory(request.resource.data); // Allow simulation server to record history
+      // Only admins may record history (nothing in the app writes here today)
+      allow write: if isAdmin() && isValidSimulationHistory(request.resource.data);
     }
 
     // Routes Configuration (Remote Control)
